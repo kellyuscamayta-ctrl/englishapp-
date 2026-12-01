@@ -8,6 +8,6 @@
 - Viewports 320,390,430,820,1024,1280,1440,1920 en ambos temas: plan, diagnóstico, teoría nueva y léxico sin desbordamiento detectado. Reflujo CSS .8/1/1.25/2 probado en perfil: no equivale a zoom nativo. Capturas de plan en 390/820/1440, ambas paletas.
 - Preview staging READY: 50 archivos y hashes SHA-1 contrastados con árbol remoto completo. No recorrido remoto tras autenticación; protección Vercel intacta; producción anterior conserva aliases.
 
-Entorno local: Chromium aislado con file:// por bloqueo de red/loopback. Dispositivos físicos, Safari, zoom nativo y lector de pantalla pendientes. CI se documenta según su estado real; el workflow preparado no implica ejecución aprobada.
+Entorno local: Chromium aislado con file:// por bloqueo de red/loopback. Dispositivos físicos, Safari, zoom nativo y lector de pantalla pendientes. CI verificado: run 46720615982 completed/success sobre el código 4f1f805. npm ci, check, instalación Chromium y test:browser aprobaron en Linux. Enlace y pasos en CI_RUN.md.
 
 Reproducción en clon: Node >=24, npm ci, npx playwright install chromium, npm run check, npm run test:browser. Son instrucciones para agentes/desarrollo; el propietario no necesita ejecutarlas. Variables opcionales del test: ENGLISHAPP_TEST_DEPS, ENGLISHAPP_CHROMIUM, ENGLISHAPP_TEST_OUTPUT. No dependencias de ejecución en la aplicación.
