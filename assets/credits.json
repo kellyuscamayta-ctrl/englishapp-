@@ -1,0 +1,77 @@
+{
+  "license": "Unsplash License",
+  "licenseUrl": "https://unsplash.com/license",
+  "verifiedOn": "2026-11-17",
+  "assets": [
+    {
+      "file": "images/activities/two-pilots.jpg",
+      "author": "Benjamin Chambon",
+      "source": "https://unsplash.com/photos/two-pilots-sitting-in-the-cockpit-of-an-airplane-CXVuxsTYI2Y",
+      "description": "Dos pilotos sentados en una cabina; la actividad describe esta escena."
+    },
+    {
+      "file": "images/lessons/airport-dusk.jpg",
+      "author": "Hieu (@thehncreative)",
+      "source": "https://unsplash.com/photos/airplane-connected-to-jet-bridge-at-airport-tarmac-yKWKcn1T27I",
+      "description": "Avión United Boeing 787-9 junto a la terminal; portada."
+    },
+    {
+      "file": "images/backgrounds/wing-sunset.jpg",
+      "author": "Abishanth Ahilan",
+      "source": "https://unsplash.com/photos/a-view-of-the-wing-of-an-airplane-at-sunset-obkIm0ESO60",
+      "description": "Ala de avión al atardecer; ambientación inferior izquierda."
+    },
+    {
+      "file": "images/aviation/aircraft-arrival.jpg",
+      "author": "Hieu (@thehncreative)",
+      "source": "https://unsplash.com/photos/airplane-approaching-airport-runway-at-sunset-BjHg_KRMfp4",
+      "description": "Avión aproximándose a la pista; ejemplo con it."
+    },
+    {
+      "file": "images/lessons/work.jpg",
+      "author": "Vitaly Gariev",
+      "source": "https://unsplash.com/photos/people-working-at-desks-in-a-modern-office-CXxH2EiX760",
+      "description": "Oficina compartida; situaciones profesionales."
+    },
+    {
+      "file": "images/lessons/cafe.jpg",
+      "author": "Zulfahmi Al Ridhawi",
+      "source": "https://unsplash.com/photos/a-bright-and-airy-coffee-shop-interior-EBLLdsLoJOs",
+      "description": "Cafetería; situaciones de servicio y cantidad."
+    },
+    {
+      "file": "images/lessons/city.jpg",
+      "author": "Jason Ng",
+      "source": "https://unsplash.com/photos/a-city-street-with-people-walking-on-the-sidewalk-UT3gOadcdN0",
+      "description": "Ciudad y comercios; ubicaciones y situaciones urbanas."
+    },
+    {
+      "file": "images/lessons/nature.jpg",
+      "author": "Sophia DiDonato",
+      "source": "https://unsplash.com/photos/forest-path-with-autumn-leaves-Qiee3td204U",
+      "description": "Sendero otoñal; contextos de naturaleza y recorridos."
+    }
+  ],
+  "pending": [
+    {
+      "file": "images/po/po-aviator.webp",
+      "placement": "Panel Po’s Guide: retrato individual de 82 × 112 CSS px; ideal mínimo 328 × 448 px, fondo transparente.",
+      "status": "No proporcionado. Se muestra una reserva tipográfica Po; no hay ilustración nueva integrada."
+    },
+    {
+      "file": "images/activities/two-pilots-preflight.webp",
+      "placement": "Sustitución opcional para aproximarse a la maqueta: dos pilotos revisando el avión junto a la aeronave.",
+      "status": "La actividad actual usa una fotografía de cabina con su oración adaptada; no se extrajo de la maqueta."
+    },
+    {
+      "file": "images/lessons/home-life.webp",
+      "placement": "Contextos de hogar.",
+      "status": "Reservado; se presenta la situación mediante texto bilingüe, sin solicitar una imagen inexistente."
+    },
+    {
+      "file": "images/lessons/hotel-reception.webp",
+      "placement": "Contextos de recepción de hotel.",
+      "status": "Reservado; se presenta texto bilingüe."
+    }
+  ]
+}

@@ -50,6 +50,14 @@ Pronunciation:{
 "Complete the Dialogue":["A: How are you? B: I'm fine, thanks.","A: ¿Cómo estás? B: Estoy bien, gracias.","Complete the conversation.","Completa la conversación."]
 }
 };
+Object.assign(A1_SKILL_EXAMPLES.Speaking,{
+"Introduce Yourself":A1_SKILL_EXAMPLES.Speaking["Introducing Yourself"],
+"Talk About Your Family":A1_SKILL_EXAMPLES.Speaking["Talking About Your Family"],
+"Talk About Your Routine":A1_SKILL_EXAMPLES.Speaking["Daily Routines"],
+"Talk About Likes and Dislikes":A1_SKILL_EXAMPLES.Speaking["Likes and Dislikes"],
+"Ask for Prices":A1_SKILL_EXAMPLES.Speaking.Shopping,
+"Ask for Directions":A1_SKILL_EXAMPLES.Speaking["Asking for Directions"]
+});
 function a1SkillLesson(title,crumb){
 const category=crumb.label;
 if(!["Speaking","Listening","Writing","Pronunciation","Use of English","Final Review"].includes(category))return false;

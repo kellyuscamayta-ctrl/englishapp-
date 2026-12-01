@@ -18,6 +18,11 @@ const A1_VOCAB={
 "Body Parts":[["Head","Cabeza","🙂"],["Hand","Mano","✋"],["Arm","Brazo","💪"],["Leg","Pierna","🦵"],["Eye","Ojo","👁️"],["Ear","Oreja","👂"]],
 "House and Rooms":[["Kitchen","Cocina","🍳"],["Bedroom","Dormitorio","🛏️"],["Bathroom","Baño","🛁"],["Living room","Sala","🛋️"],["Garden","Jardín","🌿"]]
 };
+A1_VOCAB.Numbers=A1_VOCAB["Numbers 1–20"];
+A1_VOCAB.Days=A1_VOCAB["Days of the Week"];
+A1_VOCAB.Countries=A1_VOCAB["Countries and Nationalities"].filter((_,i)=>i%2===0);
+A1_VOCAB.Nationalities=A1_VOCAB["Countries and Nationalities"].filter((_,i)=>i%2===1);
+A1_VOCAB.House=A1_VOCAB.Rooms=A1_VOCAB["House and Rooms"];
 const A1_SIGNS=[
 ["EXIT","Salida","exit"],["ENTRANCE","Entrada","entrance"],["NO SMOKING","Prohibido fumar","no-smoking"],["GATE 4","Puerta 4","gate"],["STOP","Alto / Pare","stop"],["NO ENTRY","Prohibido entrar","no-entry"],["INFORMATION","Información","info"],["RESTROOMS","Baños","restroom"]
 ];
