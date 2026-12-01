@@ -1,3 +1,17 @@
+# EnglishApp — academia en desarrollo
+
+Estado vigente: [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md). Requisitos completos: [docs/PRODUCT_REQUIREMENTS.md](docs/PRODUCT_REQUIREMENTS.md). Rama de revisión: codex/academy-foundation-2026-12-01. El currículo A1–C2 NO está completo.
+
+[Preview vigente](docs/PREVIEW.md) · [Continuidad para agentes y ChatGPT](HANDOFF.md).
+
+Node >=24: npm run dev sirve la aplicación estática; npm run check valida datos y sintaxis sin instalar dependencias de ejecución. Los launchers y herramientas portátiles locales de la laptop se conservan fuera de esta publicación.
+
+Lectura para ChatGPT: [cobertura](docs/CURRICULUM_MAP.md), [fuentes](docs/SOURCE_REGISTRY.md), [pruebas](docs/QA_REPORT.md), [migración](docs/DATA_MODEL.md), [limpieza](docs/CLEANUP_LOG.md). No se necesita acceso a conversaciones privadas de Codex.
+
+---
+
+## Registro histórico anterior
+
 # EnglishApp
 
 Aplicación estática bilingüe con interfaz premium y Grammar organizado en 76 unidades A1–C2.

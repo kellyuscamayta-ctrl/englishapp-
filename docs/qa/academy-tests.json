@@ -1,0 +1,545 @@
+{
+  "checks": [
+    {
+      "name": "Bilingual page past-simple:meaning",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery meaning",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:context",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery context",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:regular",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery regular",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:irregular",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery irregular",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:negative",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery negative",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:questions",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery questions",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:sounds",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery sounds",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:repair",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery repair",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:habits",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery habits",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:narrative",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery narrative",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:implicit",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery implicit",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:present-link",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery present-link",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:unreal",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery unreal",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page past-simple:synthesis",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery synthesis",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:meaning",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery meaning",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:form",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery form",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:negative-question",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery negative-question",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:experience",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery experience",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:result",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery result",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:states",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery states",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:adverbs",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery adverbs",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:repair",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery repair",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:quantity",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery quantity",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:open-period",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery open-period",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:dialect",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery dialect",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:gone-been",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery gone-been",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:continuity",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery continuity",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-simple:framing",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery framing",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-vs-past-simple:reference",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery reference",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-vs-past-simple:same-event",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery same-event",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-vs-past-simple:since",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery since",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-vs-past-simple:context",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery context",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-vs-past-simple:story",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery story",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page present-perfect-vs-past-simple:limits",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery limits",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page everyday-phrasal-verbs:meaning",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery meaning",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page everyday-phrasal-verbs:story",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery story",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page everyday-phrasal-verbs:entries",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery entries",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page everyday-phrasal-verbs:pronoun",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery pronoun",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page everyday-phrasal-verbs:meaning-shifts",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery meaning-shifts",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page everyday-phrasal-verbs:contrast",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery contrast",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page everyday-phrasal-verbs:repair",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery repair",
+      "ok": true
+    },
+    {
+      "name": "Bilingual page everyday-phrasal-verbs:apply",
+      "ok": true
+    },
+    {
+      "name": "Reading recorded without mastery apply",
+      "ok": true
+    },
+    {
+      "name": "Old deep link preserved",
+      "ok": true
+    },
+    {
+      "name": "Mastery canonical route",
+      "ok": true
+    },
+    {
+      "name": "One PPC entry",
+      "ok": true
+    },
+    {
+      "name": "Grouped B1 card absent",
+      "ok": true
+    },
+    {
+      "name": "Notebook saved",
+      "ok": true
+    },
+    {
+      "name": "Lexical sense saved",
+      "ok": true
+    },
+    {
+      "name": "Spanish search has results",
+      "ok": true
+    },
+    {
+      "name": "Local profile persists",
+      "ok": true
+    },
+    {
+      "name": "Theme light:bilingual",
+      "ok": true
+    },
+    {
+      "name": "Axe light:bilingual",
+      "ok": true
+    },
+    {
+      "name": "Theme light:en",
+      "ok": true
+    },
+    {
+      "name": "ES hidden",
+      "ok": true
+    },
+    {
+      "name": "Individual translation reveal",
+      "ok": true
+    },
+    {
+      "name": "Axe light:en",
+      "ok": true
+    },
+    {
+      "name": "Theme light:es",
+      "ok": true
+    },
+    {
+      "name": "Essential English preserved",
+      "ok": true
+    },
+    {
+      "name": "Axe light:es",
+      "ok": true
+    },
+    {
+      "name": "Theme dark:bilingual",
+      "ok": true
+    },
+    {
+      "name": "Axe dark:bilingual",
+      "ok": true
+    },
+    {
+      "name": "Theme dark:en",
+      "ok": true
+    },
+    {
+      "name": "ES hidden",
+      "ok": true
+    },
+    {
+      "name": "Individual translation reveal",
+      "ok": true
+    },
+    {
+      "name": "Axe dark:en",
+      "ok": true
+    },
+    {
+      "name": "Theme dark:es",
+      "ok": true
+    },
+    {
+      "name": "Essential English preserved",
+      "ok": true
+    },
+    {
+      "name": "Axe dark:es",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 320:light",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 320:dark",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 390:light",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 390:dark",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 430:light",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 430:dark",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 820:light",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 820:dark",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 1024:light",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 1024:dark",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 1280:light",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 1280:dark",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 1440:light",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 1440:dark",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 1920:light",
+      "ok": true
+    },
+    {
+      "name": "PPC overflow 1920:dark",
+      "ok": true
+    },
+    {
+      "name": "No JS errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "a11y": [
+    {
+      "theme": "light",
+      "lang": "bilingual",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "lang": "en",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "lang": "es",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "lang": "bilingual",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "lang": "en",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "lang": "es",
+      "violations": []
+    }
+  ]
+}

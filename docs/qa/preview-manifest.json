@@ -1,0 +1,272 @@
+[
+  {
+    "file": "index.html",
+    "size": 2892,
+    "sha": "3a27e8f7552e54c32a5cfc2de86d479e964c8bb7",
+    "sha256": "3219800fe395a83abe4e305d315ddb1867ccf1dac386d661952239543511c9af"
+  },
+  {
+    "file": "style.css",
+    "size": 34989,
+    "sha": "3dfd9b38e2c5e189464b19c8ee7ccc02fbc2d9d9",
+    "sha256": "199de3e26261e7c25a95499991913d021e742c2378a50cdccda4813a42196d2e"
+  },
+  {
+    "file": "premium.css",
+    "size": 37176,
+    "sha": "8a2de08310532421b716b7837df2cb3188058019",
+    "sha256": "e9d1836d493a066a86b1f978f8b01e0044d6bd85c687b712faa1b3a4eb47b20a"
+  },
+  {
+    "file": "premium.js",
+    "size": 31054,
+    "sha": "839858e93f53a5ab611ced367963a1010060eb78",
+    "sha256": "3ac026705385cbfb121cf2d86c4deaa89f1b975d3bdc2c27711ef485a48ef7ed"
+  },
+  {
+    "file": "app.js",
+    "size": 65647,
+    "sha": "639cafee86d67a8d2e50d0b2cb6b305f791a1db4",
+    "sha256": "765452e64632315b6dfea831ee0b1c50faf60b7d67a984dfa9ced84be639728c"
+  },
+  {
+    "file": "a1-activities.js",
+    "size": 9747,
+    "sha": "b7c0f58af988e9829a27a0484bc26bd03fc63301",
+    "sha256": "626b6a64b09d15916adf0e4a6b85d7e737c644806edb0eb46b16256f4d72baf7"
+  },
+  {
+    "file": "a1-skills.js",
+    "size": 10650,
+    "sha": "6b742c32190d1c9e25f8fa02733f1f70e0c0ab00",
+    "sha256": "ea3105dd51291a5d6bc3d8837f6ba0e92a9e845be48043afb98bc3fea57035dc"
+  },
+  {
+    "file": "grammar-visuals.js",
+    "size": 4401,
+    "sha": "7495e253a7326a41a248322021a05baea5842122",
+    "sha256": "1bfb06814ae434b7de4a8a7d6027ce1141293785ea4fdccc3cb8df6209c1b925"
+  },
+  {
+    "file": "po-cat.svg",
+    "size": 1895,
+    "sha": "3561baaaca23790aaabf8cd151bad4471ff3f2a9",
+    "sha256": "e8012d72b07743061ef19bbf437c1620cc0531e035509037466df0751119f299"
+  },
+  {
+    "file": "po-illustrated.svg",
+    "size": 2642,
+    "sha": "cdc8b446dc6adbbf360c51065bb53c8625487ab9",
+    "sha256": "e0e1e3a3c0f58d39fd576fe88c840f396137d072446c2e156c1157ce478e4c8b"
+  },
+  {
+    "file": "grammar/a1-structures.js",
+    "size": 39449,
+    "sha": "303ec1cb3296b02426dc268352b6dc9540ef4225",
+    "sha256": "938f765c560535b9e5ef299f34821871e7b3585e35dc0b5cbfab9de09329f0ee"
+  },
+  {
+    "file": "grammar/a1.js",
+    "size": 27821,
+    "sha": "8290160b9f6329b678922af9a0deb2d91cd56f23",
+    "sha256": "166e898158515c9e372a89ad13f64daeab4306f5dbb761402064e5faad6eb6db"
+  },
+  {
+    "file": "grammar/a2-functions.js",
+    "size": 20516,
+    "sha": "1c7bc0040ae308b5dbb01df7bfe24c7d0b799d86",
+    "sha256": "a309665b2916e94fc4f453e4a82c4405e70aac9489425b434e308c1c67460e0d"
+  },
+  {
+    "file": "grammar/a2.js",
+    "size": 20441,
+    "sha": "4d2bcd873e31b9842acd50a1dbc61733ff3e08ba",
+    "sha256": "dcec02edd1868ac17251c6c36478d10acd9c3b41704f03f115e0ed882c5318d0"
+  },
+  {
+    "file": "grammar/b1-meaning.js",
+    "size": 15153,
+    "sha": "ab8cd62f7de0021e8ab839d85b88b63ec2f38622",
+    "sha256": "4eaf1f212374373b4c8c0f6a3727bdf81b0d67c1aa153638ce8bbf23c95c7f7c"
+  },
+  {
+    "file": "grammar/b1.js",
+    "size": 19160,
+    "sha": "69602821833d478b87ac098b0f66ec7c2658e355",
+    "sha256": "cf435d52bb74be489d145044cac17e068af24fddeca746f04e7f1f7da293e814"
+  },
+  {
+    "file": "grammar/b2-choices.js",
+    "size": 18225,
+    "sha": "31d8db0a196d4cd5c00041b797bf1ac87f02c9b5",
+    "sha256": "38464141c2ec656b3743823e79677e7a0f138afde621497a54c0d21db4ee4427"
+  },
+  {
+    "file": "grammar/b2.js",
+    "size": 19182,
+    "sha": "e2c41fe360e43b8f2773aad5798e6c1a72ba36ef",
+    "sha256": "1daf943a7b27c66782afdfe37f67a19f42273a1c18a75b10263d3125c77833b6"
+  },
+  {
+    "file": "grammar/c1.js",
+    "size": 26231,
+    "sha": "f8dd88bdde1c2102b9d0a552372b79f78b4e718c",
+    "sha256": "297dbdf04080d3aab0dcbe74818b6bc4b573cd258d9fa511259c267cd7bafc79"
+  },
+  {
+    "file": "grammar/c2.js",
+    "size": 24187,
+    "sha": "eb29e6957c8a3ac062cf82a06536db50b3b0a474",
+    "sha256": "ee73484828fe0dca3fb4f25f74d89abb19b8f147b4305fbd0dcbfb4fc748b255"
+  },
+  {
+    "file": "grammar/catalog.js",
+    "size": 1755,
+    "sha": "9185264d2186a5cb9c71bcc884ffc056d424041e",
+    "sha256": "02be2c56cdc275f52e8254cad92fabf714562c7274e7ccaef653cb469c4872a0"
+  },
+  {
+    "file": "grammar/course.css",
+    "size": 7507,
+    "sha": "12f4b78a0feeb99c0d13692e9f0bcffda25c0819",
+    "sha256": "123b4205e43dbaeea5dfebe9e74821a36ebee5e83c48279007234902d58e2efd"
+  },
+  {
+    "file": "grammar/course.js",
+    "size": 24950,
+    "sha": "541b8a6f57b0c1030b437fbc3391045be6bc8287",
+    "sha256": "dc6bbcc72022b9455e398656d9116bfae0bbcf029b420af5798fc1367d3d685a"
+  },
+  {
+    "file": "grammar/editorial.js",
+    "size": 6462,
+    "sha": "092997a1fb3a2c12bd18dbe46cdaf4f799fa72e5",
+    "sha256": "f27aa750e14529f24d716782071da71b754c15def4499b05b8d45335dc584f43"
+  },
+  {
+    "file": "grammar/review.js",
+    "size": 3318,
+    "sha": "352ee3d99c7a766d005552bd46e7e67659c41088",
+    "sha256": "a1bded99747b97b67d5b0cc4bcc7e543c0ae425ea630b3aa24de9792e88bc713"
+  },
+  {
+    "file": "assets/images/activities/two-pilots.webp",
+    "size": 48468,
+    "sha": "e13d27700e26b629cbcab73d37549067cbc6c480",
+    "sha256": "e8ed1f7934e442b3e0754b7b241c68504cf7dc99e24beafd9f5ec1194e65db36"
+  },
+  {
+    "file": "assets/images/aviation/aircraft-arrival.webp",
+    "size": 39342,
+    "sha": "c3ad02050e95047e8217a485bb97f3acf2f04dd8",
+    "sha256": "088fcba64d40e2c4902dc36153f0168401c76706f63700a56f2d2a99aa24af17"
+  },
+  {
+    "file": "assets/images/backgrounds/wing-sunset.webp",
+    "size": 30866,
+    "sha": "d336e95a559a91745a44409f185d2565afa23b0b",
+    "sha256": "7ba93bc1d96f82f96391b3de973d285ad38624cde6283e762e33dbb779fce408"
+  },
+  {
+    "file": "assets/images/lessons/airport-dusk.avif",
+    "size": 46561,
+    "sha": "a409ff401121f1bf510b0fc8c2ef2596f7d34d45",
+    "sha256": "4f2be68f1d30614ffa6ef682f5a336fcda9c87b179dcc0f1d6c2a8e131263678"
+  },
+  {
+    "file": "assets/images/lessons/cafe.avif",
+    "size": 73479,
+    "sha": "530eb2414c9cccad5261b055411b724278725bb0",
+    "sha256": "005d24b21dd313cb7c4e909734bdeafd12ac90f15128f3a797dc09cdb3f22d62"
+  },
+  {
+    "file": "assets/images/lessons/city.avif",
+    "size": 53972,
+    "sha": "1ed6ad92c19c895abc67f222b4c7963310b88111",
+    "sha256": "f43112d56f02de3ade1305b65bcbc11f1655f6a62ed49503e7972ce13313a6de"
+  },
+  {
+    "file": "assets/images/lessons/nature.avif",
+    "size": 78220,
+    "sha": "8b3dfa49b5940fc305730c6409ab1867d2b6aeeb",
+    "sha256": "d009297580f9ab1a4b7c265f3ec591a9cca24ccbbe3eb8921206c34e7581cf18"
+  },
+  {
+    "file": "assets/images/lessons/work.webp",
+    "size": 42470,
+    "sha": "e4c47c5a8b92d8bc1aa7017d26756c28d751eaff",
+    "sha256": "97b6669cde928f611d375e8698a6110440af6e1f56b320b6aae957a28498397e"
+  },
+  {
+    "file": "assets/images/ppc/study-desk-web-v1.webp",
+    "size": 113076,
+    "sha": "4cd4e3be3d7aebf00fd78852ab7bc6e94fe7f647",
+    "sha256": "29c7e89c5332220e6e5782482525d688bfddece08537fa5b6afbe1595a42ab06"
+  },
+  {
+    "file": "grammar/ppc-content.js",
+    "size": 50908,
+    "sha": "dedb4f48e8588c66900255b5b1d8f3f8d19c4181",
+    "sha256": "2b53f9e888a1feb6b1f6c15f7d9375de17ea2ca880494ce006f4a04827e58d2c"
+  },
+  {
+    "file": "grammar/ppc-pilot-data.js",
+    "size": 73261,
+    "sha": "28b99da8d550a507bb92634d1131cd7bc694a7ae",
+    "sha256": "594e8294c582a6e649d74c48dccfdb0b351788f924b7150b4712bd4ce0d3ed71"
+  },
+  {
+    "file": "grammar/ppc-pilot-labs.js",
+    "size": 7797,
+    "sha": "ae966d615f90dfe7a1f3be54cec13f2cf2811244",
+    "sha256": "632745723b9203375dd09becf35787431cb1c65693e32d12d1a634e477b917c3"
+  },
+  {
+    "file": "grammar/ppc-pilot.js",
+    "size": 30551,
+    "sha": "41141f3413cf5f60ca749acf3247be584ba4824e",
+    "sha256": "ab62ec986821cdee08ad2b1af76eb8973841506918e29c9bd73841b27cb5b6e7"
+  },
+  {
+    "file": "grammar/ppc-pilot.css",
+    "size": 13985,
+    "sha": "465274aea25490c728d63769c3b89e9e850d52ff",
+    "sha256": "6dd059d5fc5ccee3e38b4e6c6ed67c9009cdffc47ce05ba3f1d326f6827ce6ad"
+  },
+  {
+    "file": "assets/images/ppc/reading-states-v2.webp",
+    "size": 93980,
+    "sha": "dcafa388c524c24d70ec5f16899ae62fc1b93130",
+    "sha256": "ed51989dd5d4b115520b5822e68423b96a72f64eac1c38258ae154395fa565bd"
+  },
+  {
+    "file": "academy/preferences.js",
+    "size": 1365,
+    "sha": "f71ef179ccbbef80f761517c02ac43e829a37521",
+    "sha256": "1c35295f592b66de56967f01e526f5dbf31b49c230fbda786e7cd25375bd6a7b"
+  },
+  {
+    "file": "academy/content.js",
+    "size": 31578,
+    "sha": "cc99009a08c6c4ee8c0ebd15e2139e7fb4c39c31",
+    "sha256": "32c2f86f94d153a684c0b7699e83bb895b59b9ef62c1801cd7dd7cf3237dab30"
+  },
+  {
+    "file": "academy/map.js",
+    "size": 77945,
+    "sha": "c590e80f75db3d8b84265f6f71a4627f3365194c",
+    "sha256": "8e0f5e23aae6c6dcbdaeb09bacfc923ad02992c37c78e7482e6c3fadc023e07c"
+  },
+  {
+    "file": "academy/academy.js",
+    "size": 21762,
+    "sha": "bdd95cb3f486b87f9e1f4a07b3b526ab7b97515b",
+    "sha256": "dfb84d697dc3b5d1dccf21f4fd5731963dcfc99328f39aeb5f0504c63b4155a4"
+  },
+  {
+    "file": "academy/academy.css",
+    "size": 10604,
+    "sha": "99c48a2abc63210941183a0399ed9951f13a4f70",
+    "sha256": "edcfd1a5becaabc85d02bf6c94c481148b5528be215dd6c6ee177b93b44b051a"
+  }
+]

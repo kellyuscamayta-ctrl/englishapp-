@@ -118,7 +118,7 @@ const PPCPilotData=(()=>{
  const assessments=legacy.map((p,i)=>p.assessment.map((q,j)=>({...q,id:`exam-${i+1}-${j}`,type:q.options?'choice':'text',contrast:B('The requested context determines the intended focus; a grammatical alternative can answer a different question.','El contexto determina el enfoque; una alternativa gramatical puede responder a otra pregunta.'),example:B('She has completed three reports. She has been working all morning.','Ha completado tres informes. Ha estado trabajando toda la mañana.')})));
  const parts=[{id:1,level:'B1',name:'Foundations',title:B('Present Perfect Continuous 1','Presente perfecto continuo 1'),prerequisites:['grammar-lesson-a1-continuous','grammar-lesson-a2-perfect'],blocks:fBlocks,assessment:assessments[0]},{id:2,level:'B2',name:'Mastery',title:B('Present Perfect Continuous 2','Presente perfecto continuo 2'),prerequisites:['grammar-B1-ppc-1','grammar-lesson-b1-perfect'],blocks:mBlocks,assessment:assessments[1]}];
  for(const p of parts)for(const b of p.blocks){b.level=p.level;b.part=p.id;b.pages.forEach(pg=>{pg.objectives=b.objectives;pg.sources=b.sources})}
- return {parts,concepts,sources,legacy,errors};
+ for(const p of parts)p.title=B('Present Perfect Continuous','Presente perfecto continuo');return {parts,concepts,sources,legacy,errors};
 })();
 
 

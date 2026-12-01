@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "check": "node --check app.js && node --check a1-activities.js && node --check a1-skills.js && node --check grammar-visuals.js && node --check premium.js && node scripts/check-grammar.mjs && node scripts/check-ppc.mjs"
+    "check": "node --check app.js && node --check a1-activities.js && node --check a1-skills.js && node --check grammar-visuals.js && node --check premium.js && node scripts/check-grammar.mjs && node scripts/check-ppc.mjs && node scripts/check-academy.mjs"
   },
   "engines": {
     "node": ">=24"
