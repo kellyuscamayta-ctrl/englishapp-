@@ -4,6 +4,8 @@ Estado vigente: [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md). 
 
 [Preview vigente](docs/PREVIEW.md) · [Continuidad para agentes y ChatGPT](HANDOFF.md).
 
+Lote 2: 17 temas / 136 páginas de Academy; diagnóstico orientativo Grammar/Vocabulary, perfil ampliado, plan y cuaderno de errores. Calibración y currículo restante pendientes.
+
 Node >=24: npm run dev sirve la aplicación estática; npm run check valida datos y sintaxis sin instalar dependencias de ejecución. Los launchers y herramientas portátiles locales de la laptop se conservan fuera de esta publicación.
 
 Lectura para ChatGPT: [cobertura](docs/CURRICULUM_MAP.md), [fuentes](docs/SOURCE_REGISTRY.md), [pruebas](docs/QA_REPORT.md), [migración](docs/DATA_MODEL.md), [limpieza](docs/CLEANUP_LOG.md). No se necesita acceso a conversaciones privadas de Codex.

@@ -1,11 +1,11 @@
-# Vista previa · lote 1 · 2026-12-01
+# Preview vigente · lote 2
 
-[Biblioteca](https://englishapp-f3z3wq81i-kellyuscamayta-7790.vercel.app/#library) · [Grammar B1](https://englishapp-f3z3wq81i-kellyuscamayta-7790.vercel.app/#grammar-B1) · [PPC Foundations](https://englishapp-f3z3wq81i-kellyuscamayta-7790.vercel.app/#grammar/topic/present-perfect-continuous/foundations) · [PPC Mastery](https://englishapp-f3z3wq81i-kellyuscamayta-7790.vercel.app/#grammar/topic/present-perfect-continuous/mastery) · [Preferencias y perfil](https://englishapp-f3z3wq81i-kellyuscamayta-7790.vercel.app/#academic-profile)
+[Perfil](https://englishapp-55ne8jzzp-kellyuscamayta-7790.vercel.app/#academic-profile) · [Diagnóstico](https://englishapp-55ne8jzzp-kellyuscamayta-7790.vercel.app/#diagnostic) · [Plan](https://englishapp-55ne8jzzp-kellyuscamayta-7790.vercel.app/#study-plan) · [Biblioteca](https://englishapp-55ne8jzzp-kellyuscamayta-7790.vercel.app/#library) · [Errores](https://englishapp-55ne8jzzp-kellyuscamayta-7790.vercel.app/#mistake-journal)
 
-Vercel: dpl_FeYVrxqdzwaPG5ttvxJUGVKyjqUo, target staging, READY. Protegida por la autenticación existente de Vercel: iniciar sesión con una cuenta que tenga acceso al proyecto. No se ha desactivado la protección ni generado un enlace de bypass. Producción no se ha promovido.
+Deployment dpl_CDyVwkS9GBA9qf17HD9BFSARidQx, staging, READY. 50 archivos contrastados por hash con árbol remoto. Mantiene autenticación Vercel: iniciar sesión con cuenta autorizada; no se creó bypass. Producción y main no se promueven.
 
-Los 45 archivos del manifiesto de preview coinciden por SHA-1 con el árbol remoto completo. Las pruebas funcionales fueron locales en Chromium aislado; no se afirma recorrido remoto tras autenticación. localStorage pertenece a cada origen: una URL nueva de preview no comparte automáticamente el progreso de otra URL. Las claves y migraciones se preservan en un mismo origen.
+Cada origen conserva su localStorage: una URL de preview nueva no comparte automáticamente los registros de una preview distinta. Las claves previas siguen intactas. Los datos de prueba de las capturas son sintéticos.
 
-Revisión sugerida: buscar “perfect” en Biblioteca; abrir un tema y sus pestañas Foundations/Mastery; cambiar tema e idioma en ajustes; guardar apuntes; abrir Everyday Phrasal Verbs y guardar una acepción; revisar PPC y sus dos laboratorios existentes. El nivel del perfil es declarado por el usuario, no diagnóstico.
+Para revisar: completa perfil opcional; realiza diagnóstico breve, pausa y retoma; revisa respuestas y journal; abre el plan, cambia días/minutos y replanifica; busca past perfect o vocabulary y revisa sus partes. El diagnóstico es orientativo y no calibrado, no certificado MCER.
 
-Esta es una entrega incremental: véanse IMPLEMENTATION_STATUS.md y QA_REPORT.md para límites y pendientes. No equivale a completar A1–C2 ni a aprobación del propietario.
+Alcance y pendientes: IMPLEMENTATION_STATUS.md. Capturas: qa/batch-2/README.md. No se considera completo A1–C2.

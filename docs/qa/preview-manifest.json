@@ -1,9 +1,9 @@
 [
   {
     "file": "index.html",
-    "size": 2892,
-    "sha": "3a27e8f7552e54c32a5cfc2de86d479e964c8bb7",
-    "sha256": "3219800fe395a83abe4e305d315ddb1867ccf1dac386d661952239543511c9af"
+    "size": 3129,
+    "sha": "ca6ffb016bb142e6d85e266449ec2373fe2979af",
+    "sha256": "1b835ed788b5330582c56846a22dc172f708e5c5a9edc2e2aac437c8d97b2f15"
   },
   {
     "file": "style.css",
@@ -223,9 +223,9 @@
   },
   {
     "file": "grammar/ppc-pilot.js",
-    "size": 30551,
-    "sha": "41141f3413cf5f60ca749acf3247be584ba4824e",
-    "sha256": "ab62ec986821cdee08ad2b1af76eb8973841506918e29c9bd73841b27cb5b6e7"
+    "size": 30571,
+    "sha": "f7ca2bd24c2b598b17479caafcb98bc4abc347c1",
+    "sha256": "7c951e44555c1ba5c59f238dbf2bfe2e3b45e1fe9d336e32a30b6f1b7cac45c3"
   },
   {
     "file": "grammar/ppc-pilot.css",
@@ -253,20 +253,50 @@
   },
   {
     "file": "academy/map.js",
-    "size": 77945,
-    "sha": "c590e80f75db3d8b84265f6f71a4627f3365194c",
-    "sha256": "8e0f5e23aae6c6dcbdaeb09bacfc923ad02992c37c78e7482e6c3fadc023e07c"
+    "size": 83448,
+    "sha": "a33c6a9477d084aebf2fbe3a30ecf0d9e20c4d50",
+    "sha256": "9e51532778007a0a627095d2e55dde778e175b6edffde5e2b042efb73c8d1d70"
   },
   {
     "file": "academy/academy.js",
-    "size": 21762,
-    "sha": "bdd95cb3f486b87f9e1f4a07b3b526ab7b97515b",
-    "sha256": "dfb84d697dc3b5d1dccf21f4fd5731963dcfc99328f39aeb5f0504c63b4155a4"
+    "size": 21880,
+    "sha": "03ab8260b296db29cb8685a5ea2b130a21360867",
+    "sha256": "a47b840b4bab46d4fac2148e3d958c184caf51a295bd9f55a799a43428e4ca3c"
   },
   {
     "file": "academy/academy.css",
-    "size": 10604,
-    "sha": "99c48a2abc63210941183a0399ed9951f13a4f70",
-    "sha256": "edcfd1a5becaabc85d02bf6c94c481148b5528be215dd6c6ee177b93b44b051a"
+    "size": 12951,
+    "sha": "a12172c64fe7a9896b3eff7dff7513ed3c4a614b",
+    "sha256": "45e85c35448611d5c0f0dc1a5701e2326c76df77817c207fe8a4ea97bb0d503b"
+  },
+  {
+    "file": "academy/content-expansion.js",
+    "size": 56864,
+    "sha": "f3ba71b3264d9595aa210c10619d5da8178bb0e2",
+    "sha256": "306c862dabd1e024b132c1fc1ca8d366ada52a9e7198e84262299594f4e917f9"
+  },
+  {
+    "file": "academy/vocabulary-expansion.js",
+    "size": 23826,
+    "sha": "6c95d3db15171ff253fdaebed93f2e090c32ceab",
+    "sha256": "35abd98d526772970d0f16a6fa93e7996b2ef0b5dad5c92020b3ed309e7c6356"
+  },
+  {
+    "file": "academy/study-data.js",
+    "size": 25755,
+    "sha": "31ebcced14d862e97fc4546b44a09466830fd1e6",
+    "sha256": "298b7a2f61aee45a859da46aa581b6d4ae0354543578e5cd4183b5b8eb2f66a8"
+  },
+  {
+    "file": "academy/study-core.js",
+    "size": 5472,
+    "sha": "c01461d90fef7932d4d358615651fda5a3b615a9",
+    "sha256": "62027004fdc3d01ce703a58b1f04854b46d5573454f2fd2ff1f50501ae65e563"
+  },
+  {
+    "file": "academy/study.js",
+    "size": 27913,
+    "sha": "4800bb4867725b9450102c56743396fa39386904",
+    "sha256": "dba6fd1242be0c76cc1375642e2fb4b059c3ee02ada2009fa061ec2c2d056222"
   }
 ]

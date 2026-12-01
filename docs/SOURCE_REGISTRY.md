@@ -23,3 +23,6 @@ Pendientes específicos: contenido completo autorizado de Essential/English/Adva
 
 Por lección nueva, academy/content.js contiene URL, sección y fecha en sources; las explicaciones son propias. Las recomendaciones B1 de las tres acepciones son editoriales, no niveles oficiales verificados. Fuentes y revisión del piloto anterior: PPC-PILOT-CORRECTIVE.md y el registro histórico del 27-11.
 
+
+## Lote 2
+Fuentes adicionales y límites de acceso en RESEARCH_REPORT.md; referencias por tema en los dos módulos expansion y ASSESSMENT_SOURCES.json. Se contrastaron extractos oficiales; no se afirma lectura completa de libros ni validación empírica del diagnóstico. IPA UK/US en corroborate y disinterested, con URL/fecha por entrada; no se inventó el resto.

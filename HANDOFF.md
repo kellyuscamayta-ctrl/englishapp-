@@ -1,18 +1,9 @@
-# Continuidad de EnglishApp · 2026-12-01
+# Continuidad de EnglishApp · lote 2 · 2026-12-01
 
-## Antes de editar
-Leer docs/PRODUCT_REQUIREMENTS.md íntegro, incluidos anexos; prevalecen 00 y 53–72. Luego docs/IMPLEMENTATION_STATUS.md, SOURCE_REGISTRY.md, DATA_MODEL.md y QA_REPORT.md. Trabajar sobre esta aplicación estática existente. No añadir otra aplicación ni regenerar el PPC aprobado como referencia editorial. Este lote aún requiere revisión del propietario.
+Leer docs/PRODUCT_REQUIREMENTS.md íntegro; prevalecen 00 y 53–72. Luego IMPLEMENTATION_STATUS, DATA_MODEL, ASSESSMENT_RUBRICS, SOURCE_REGISTRY, RESEARCH_REPORT y QA_REPORT. Mantener app estática y PPC; no regenerar contenido del piloto. Rama codex/academy-foundation-2026-12-01; commit anterior e8a3d89e95af7a1ba2782bbdddf790d8c3e215ba; recuperación inicial 9a72d4f. Preview en docs/PREVIEW.md. Producción requiere autorización separada.
 
-## Estado ejecutable
-Rama: codex/academy-foundation-2026-12-01. Recuperación previa: 9a72d4ff4e14a23d98890803d81d4a5f43b3afc7. Preview vigente: [docs/PREVIEW.md](docs/PREVIEW.md). main y producción se conservan. No hay backend ni dependencia de ejecución: Node >=24, npm run dev; npm run check valida datos y sintaxis. Los comandos son instrucciones para futuros agentes; el propietario no tiene que ejecutarlos.
+AcademyData se compone de content.js + content-expansion.js + vocabulary-expansion.js. 17 temas/136 páginas/23 acepciones, NO nivel terminado. PPC conserva 100 páginas/75 tareas/dos labs. Academy antes de PPC/Grammar en rutas. StudyData/StudyCore/Study aportan perfil ampliado, diagnóstico, plan, journal y evidencia sin backend. Claves antiguas no se borran. No introducir otra implementación paralela.
 
-index.html carga preferencias antes de CSS. app.js delega primero a Academy, luego PPC y Grammar. academy/content.js contiene cuatro temas/42 páginas; academy/map.js es un mapa mínimo de 201 entradas, NO cursos terminados. Academy ofrece biblioteca, preferencias, perfil inicial y guardado local. PPC conserva 100 páginas/75 tareas/dos labs y sus claves v1/v2. Los otros 76 resúmenes históricos siguen activos y etiquetados como pendientes de expansión.
+Próximo trabajo prioritario: completar temas y evaluaciones profundos de Grammar/Vocabulary por lotes; seguir separando grupos históricos con recuperación/aliases; ampliar acepciones e IPA verificado; normalizar texto histórico para idioma; calibración diagnóstica y revisión docente; prueba Safari/iPad físico y zoom nativo. El banco diagnóstico es editorial y finito. No promover su regla 75% a nivel certificado.
 
-## Siguiente lote prioritario
-1. Profundizar Grammar/Vocabulary por temas canónicos individuales con Foundations/Mastery internas; auditar grupos amplios restantes y fuentes por acepción. No equiparar lectura con dominio.
-2. Completar normalización de textos históricos para las preferencias de idioma y verificar temas en Safari/iPad físicos, teclado, lector de pantalla y zoom real.
-3. Ampliar perfil académico; después diagnóstico Grammar/Vocabulary y planificación con criterios revisados, sin atribuir calibración CEFR inexistente.
-4. Completar investigación prioritaria: SOURCE_REGISTRY distingue consultado/localizado/pendiente. No copiar listas comerciales ni inventar IPA, fuentes o nivel de acepciones. English Path del propietario no está disponible; no bloquear lo demás.
-5. Hacer portable la batería de navegador/CI; npm run check ya es independiente de dependencias externas. Los resultados publicados son pruebas reales de esta sesión, no una ejecución de CI.
-
-No implementar aún Studios, Cinema, Shadowing, audio/IA nuevo ni servicios de pago. No publicar en producción sin autorización. No borrar notas/progreso, cambiar visibilidad del repositorio ni importar datos personales. Véanse FUTURE_BACKLOG, CLEANUP_LOG, PRIVACY_AND_SECURITY y CHANGELOG.
+Node >=24; npm ci (solo dev), npm run check, npm run test:browser. Browser test portable scripts/test-study-browser.mjs; workflow quality.yml preparado. Consultar resultado real de Actions, no darlo por aprobado. No contratar servicios, publicar producción, cambiar visibilidad o enviar datos personales. Studios/Cinema/Shadowing/IA/audio nuevo/cuentas autenticadas siguen en fases futuras.

@@ -1,9 +1,10 @@
-# Trabajo restante y fases reservadas
+# Pendientes vigentes
 
-1. Completar auditoría semántica de grupos y prerrequisitos, normalizar datos bilingües históricos y cobertura por sentido.
-2. Lotes profundos A1, A2, B1, B2, C1, C2 de Grammar/Vocabulary con fuentes verificadas, contraste y revisión. Ninguno se declara completo ahora.
-3. Bienvenida/perfil ampliados, diagnóstico original Grammar/Vocabulary breve/detallado calibrado; incertidumbre, reanudación, variantes y recomendaciones. Nunca nivel general CEFR basado solo en dos competencias. Planificación básica desde tiempo/prerrequisitos reales.
-4. Mistake Journal, repaso espaciado/evidencia de retención y red de conceptos compartida.
-5. Solo después: audio nuevo, Po AI, Listening/Speaking/Writing/Reading Studios, Pronunciation acústica, Cinema, Shadowing, evaluación integral, multimedia CMS y sincronización multiusuario con permisos.
+1. Completar TODO Grammar/Vocabulary A1–C2 con teoría, matices y evaluación por tema; 208 entradas del mapa no equivalen a cursos completos. Profundidad no se sustituye por títulos.
+2. Auditar grupos históricos restantes y normalizar idiomas/diagramas; no eliminar contenido útil.
+3. Calibrar diagnóstico con revisión especializada y datos consentidos; ampliar variantes y tareas antes de estimar niveles medidos.
+4. Ampliar léxico por acepción e IPA verificado; continuar todas las fuentes y colecciones de PRODUCT_REQUIREMENTS, sin copiar bancos/listas comerciales.
+5. Safari/iPad físicos, teclado/lector de pantalla y zoom nativo; verificar CI real.
+6. Futuras fases reservadas: cuentas autenticadas/sincronización, evaluaciones de otras competencias, audio/IA, Studios, Cinema, Shadowing. No contratar servicios ni publicar en producción sin autorización.
 
-Conservar requisitos íntegros 00–72 y anexos. No activar gastos ni publicar en producción sin autorización. Las comparativas de todas las aplicaciones y muestras editoriales autorizadas se investigarán por utilidad, no se copiarán funciones indiscriminadamente.
+Ya funcionales en lote 2: perfil ampliado, diagnóstico de aprendizaje limitado, plan para teoría disponible, journal con repaso simple y exportación. Persisten límites detallados en IMPLEMENTATION_STATUS y ASSESSMENT_RUBRICS.

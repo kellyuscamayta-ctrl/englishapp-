@@ -1,5 +1,5 @@
 const AcademyMap = {
-  "version": "2026-12-01",
+  "version": "2026-12-01-batch-2",
   "levels": [
     "A1",
     "A2",
@@ -27,21 +27,24 @@ const AcademyMap = {
       "prerequisites": []
     },
     {
-      "id": "be",
+      "id": "be-present",
       "skill": "grammar",
       "title": "be",
       "levels": [
         "A1"
       ],
       "aliases": [
+        "be",
         "be"
       ],
-      "status": "planned",
+      "status": "internal-editorial-review",
       "sources": [
-        "owner-minimum-map"
+        "be"
       ],
       "levelEvidence": "editorial proposal; validation pending",
-      "prerequisites": []
+      "prerequisites": [],
+      "canonicalRoute": "grammar/topic/be-present/foundations",
+      "pageCount": 8
     },
     {
       "id": "possessive-adjectives-pronouns",
@@ -172,12 +175,16 @@ const AcademyMap = {
       "aliases": [
         "present simple"
       ],
-      "status": "planned",
+      "status": "internal-editorial-review",
       "sources": [
-        "owner-minimum-map"
+        "simple"
       ],
       "levelEvidence": "editorial proposal; validation pending",
-      "prerequisites": []
+      "prerequisites": [
+        "be-present"
+      ],
+      "canonicalRoute": "grammar/topic/present-simple/foundations",
+      "pageCount": 8
     },
     {
       "id": "adverbs-of-frequency",
@@ -206,12 +213,17 @@ const AcademyMap = {
       "aliases": [
         "present continuous"
       ],
-      "status": "planned",
+      "status": "internal-editorial-review",
       "sources": [
-        "owner-minimum-map"
+        "continuous",
+        "stative"
       ],
       "levelEvidence": "editorial proposal; validation pending",
-      "prerequisites": []
+      "prerequisites": [
+        "be-present"
+      ],
+      "canonicalRoute": "grammar/topic/present-continuous/foundations",
+      "pageCount": 8
     },
     {
       "id": "imperatives",
@@ -397,7 +409,7 @@ const AcademyMap = {
         "past simple expansion",
         "past simple review"
       ],
-      "status": "editorial-batch-internal-review",
+      "status": "internal-editorial-review",
       "sources": [
         "past",
         "contrast"
@@ -405,7 +417,9 @@ const AcademyMap = {
       "levelEvidence": "editorial progression; topic source checked",
       "prerequisites": [
         "be-present"
-      ]
+      ],
+      "canonicalRoute": "grammar/topic/past-simple/foundations",
+      "pageCount": 14
     },
     {
       "id": "going-to",
@@ -504,7 +518,7 @@ const AcademyMap = {
         "present perfect introduction",
         "present perfect simple"
       ],
-      "status": "editorial-batch-internal-review",
+      "status": "internal-editorial-review",
       "sources": [
         "perfect",
         "contrast"
@@ -512,7 +526,9 @@ const AcademyMap = {
       "levelEvidence": "editorial progression; topic source checked",
       "prerequisites": [
         "past-simple"
-      ]
+      ],
+      "canonicalRoute": "grammar/topic/present-perfect-simple/foundations",
+      "pageCount": 14
     },
     {
       "id": "ever-never-just-already-yet-for-since",
@@ -840,12 +856,18 @@ const AcademyMap = {
       "aliases": [
         "past perfect"
       ],
-      "status": "planned",
+      "status": "internal-editorial-review",
       "sources": [
-        "owner-minimum-map"
+        "pastperfect",
+        "pastcomparison"
       ],
       "levelEvidence": "editorial proposal; validation pending",
-      "prerequisites": []
+      "prerequisites": [
+        "past-simple",
+        "present-perfect-simple"
+      ],
+      "canonicalRoute": "grammar/topic/past-perfect-simple/foundations",
+      "pageCount": 8
     },
     {
       "id": "narrative-tenses",
@@ -1146,12 +1168,18 @@ const AcademyMap = {
       "aliases": [
         "past perfect continuous"
       ],
-      "status": "planned",
+      "status": "internal-editorial-review",
       "sources": [
-        "owner-minimum-map"
+        "pastperfect",
+        "pastcomparison"
       ],
       "levelEvidence": "editorial proposal; validation pending",
-      "prerequisites": []
+      "prerequisites": [
+        "past-perfect-simple",
+        "present-perfect-continuous"
+      ],
+      "canonicalRoute": "grammar/topic/past-perfect-continuous/foundations",
+      "pageCount": 8
     },
     {
       "id": "future-perfect-and-continuous",
@@ -2067,12 +2095,17 @@ const AcademyMap = {
       "aliases": [
         "daily routines"
       ],
-      "status": "planned",
+      "status": "internal-editorial-review",
       "sources": [
-        "owner-minimum-map"
+        "dict-breakfast",
+        "dict-home",
+        "dict-address",
+        "dict-appointment"
       ],
       "levelEvidence": "editorial proposal; validation pending",
-      "prerequisites": []
+      "prerequisites": [],
+      "canonicalRoute": "vocabulary/topic/daily-routines/foundations",
+      "pageCount": 6
     },
     {
       "id": "numbers-time-dates",
@@ -3434,7 +3467,7 @@ const AcademyMap = {
         "B1"
       ],
       "aliases": [],
-      "status": "editorial-batch-internal-review",
+      "status": "internal-editorial-review",
       "sources": [
         "contrast",
         "perfect"
@@ -3443,7 +3476,9 @@ const AcademyMap = {
         "past-simple",
         "present-perfect-simple"
       ],
-      "levelEvidence": "editorial progression; topic source checked"
+      "levelEvidence": "editorial progression; topic source checked",
+      "canonicalRoute": "grammar/topic/present-perfect-vs-past-simple/foundations",
+      "pageCount": 6
     },
     {
       "id": "everyday-phrasal-verbs",
@@ -3453,14 +3488,157 @@ const AcademyMap = {
         "B1"
       ],
       "aliases": [],
-      "status": "editorial-batch-internal-review",
+      "status": "internal-editorial-review",
       "sources": [
         "phrasal",
         "carry",
         "testphrasal"
       ],
       "prerequisites": [],
-      "levelEvidence": "editorial progression; topic source checked"
+      "levelEvidence": "editorial progression; topic source checked",
+      "canonicalRoute": "vocabulary/topic/everyday-phrasal-verbs/foundations",
+      "pageCount": 8
+    },
+    {
+      "id": "stative-dynamic-verbs",
+      "skill": "grammar",
+      "title": "Stative and Dynamic Verb Meanings / Sentidos de estado y acción",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "aliases": [],
+      "status": "internal-editorial-review",
+      "canonicalRoute": "grammar/topic/stative-dynamic-verbs/foundations",
+      "pageCount": 8,
+      "sources": [
+        "stative"
+      ],
+      "prerequisites": [
+        "present-simple",
+        "present-continuous"
+      ],
+      "levelEvidence": "editorial introduction; not externally calibrated"
+    },
+    {
+      "id": "negative-inversion",
+      "skill": "grammar",
+      "title": "Inversion after negative adverbials / Inversión tras adverbiales negativos",
+      "levels": [
+        "C1",
+        "C2"
+      ],
+      "aliases": [],
+      "status": "internal-editorial-review",
+      "canonicalRoute": "grammar/topic/negative-inversion/foundations",
+      "pageCount": 8,
+      "sources": [
+        "inversion"
+      ],
+      "prerequisites": [
+        "present-perfect-simple",
+        "past-perfect-simple"
+      ],
+      "levelEvidence": "editorial introduction; not externally calibrated"
+    },
+    {
+      "id": "hedging",
+      "skill": "grammar",
+      "title": "Hedging and strength of claims / Cautela y fuerza de afirmaciones",
+      "levels": [
+        "C1",
+        "C2"
+      ],
+      "aliases": [],
+      "status": "internal-editorial-review",
+      "canonicalRoute": "grammar/topic/hedging/foundations",
+      "pageCount": 8,
+      "sources": [
+        "hedging"
+      ],
+      "prerequisites": [],
+      "levelEvidence": "editorial introduction; not externally calibrated"
+    },
+    {
+      "id": "travel-essentials",
+      "skill": "vocabulary",
+      "title": "Travel: journeys and belongings / Viajes: trayectos y pertenencias",
+      "levels": [
+        "A2"
+      ],
+      "aliases": [],
+      "status": "internal-editorial-review",
+      "canonicalRoute": "vocabulary/topic/travel-essentials/foundations",
+      "pageCount": 6,
+      "sources": [
+        "dict-miss",
+        "dict-borrow",
+        "dict-luggage",
+        "dict-return-ticket"
+      ],
+      "prerequisites": [],
+      "levelEvidence": "editorial introduction; not externally calibrated"
+    },
+    {
+      "id": "work-collocations",
+      "skill": "vocabulary",
+      "title": "Decisions, deadlines and responsibility / Decisiones, plazos y responsabilidad",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "aliases": [],
+      "status": "internal-editorial-review",
+      "canonicalRoute": "vocabulary/topic/work-collocations/foundations",
+      "pageCount": 6,
+      "sources": [
+        "dict-make-a-decision",
+        "dict-meet-a-deadline",
+        "dict-raise-concerns",
+        "dict-take-responsibility"
+      ],
+      "prerequisites": [],
+      "levelEvidence": "editorial introduction; not externally calibrated"
+    },
+    {
+      "id": "academic-evidence",
+      "skill": "vocabulary",
+      "title": "Evidence and provisional conclusions / Evidencia y conclusiones provisionales",
+      "levels": [
+        "C1"
+      ],
+      "aliases": [],
+      "status": "internal-editorial-review",
+      "canonicalRoute": "vocabulary/topic/academic-evidence/foundations",
+      "pageCount": 6,
+      "sources": [
+        "dict-tentative",
+        "dict-corroborate",
+        "dict-underlying",
+        "dict-distinction"
+      ],
+      "prerequisites": [],
+      "levelEvidence": "editorial introduction; not externally calibrated"
+    },
+    {
+      "id": "precision-and-register",
+      "skill": "vocabulary",
+      "title": "Precision, stance and impartiality / Precisión, postura e imparcialidad",
+      "levels": [
+        "C2"
+      ],
+      "aliases": [],
+      "status": "internal-editorial-review",
+      "canonicalRoute": "vocabulary/topic/precision-and-register/foundations",
+      "pageCount": 6,
+      "sources": [
+        "dict-equivocal",
+        "dict-mitigate",
+        "dict-ostensible",
+        "dict-disinterested"
+      ],
+      "prerequisites": [],
+      "levelEvidence": "editorial introduction; not externally calibrated"
     }
   ]
 };

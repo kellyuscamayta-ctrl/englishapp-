@@ -1,250 +1,214 @@
-# Mapa curricular mínimo y cobertura real
+# Curriculum map · batch 2
 
-Asignaciones editoriales provisionales; el MCER no prescribe esta lista. Fuente mínima: anexo B del requisito. Fusión por ID normalizado; la auditoría semántica de todos los grupos seguirá en próximos lotes. coverage.json conserva aliases, niveles, estado y dependencias. No se cuentan entradas planned como contenido desarrollado.
+208 minimum mapped entries; 17 canonical Academy topics contain 136 theory pages. PPC remains a separate preserved canonical pilot (100 pages). A map entry is not a complete course. No level is complete.
 
-## A1
-
-| Competencia | Entrada | ID | Estado |
-|---|---|---|---|
-| grammar | subject pronouns | subject-pronouns | planned |
-| grammar | be | be | planned |
-| grammar | possessive adjectives/pronouns | possessive-adjectives-pronouns | planned |
-| grammar | object pronouns | object-pronouns | planned |
-| grammar | articles a/an/the | articles-a-an-the | planned |
-| grammar | singular/plural | singular-plural | planned |
-| grammar | demonstratives | demonstratives | planned |
-| grammar | there is/are | there-is-are | planned |
-| grammar | have/have got | have-have-got | planned |
-| grammar | present simple | present-simple | planned |
-| grammar | adverbs of frequency | adverbs-of-frequency | planned |
-| grammar | present continuous | present-continuous | planned |
-| grammar | imperatives | imperatives | planned |
-| grammar | can/can't | can-can-t | planned |
-| grammar | question words | question-words | planned |
-| grammar | basic word order | word-order | planned |
-| grammar | prepositions of place/time | prepositions-of-place-time | planned |
-| grammar | countable/uncountable | countable-uncountable | planned |
-| grammar | some/any | some-any | planned |
-| grammar | much/many/a lot of | much-many-a-lot-of | planned |
-| grammar | basic comparatives/superlatives | comparatives-superlatives | planned |
-| grammar | past be | past-be | planned |
-| grammar | regular and common irregular past | past-simple | editorial-batch-internal-review |
-| grammar | going to | going-to | planned |
-| grammar | basic conjunctions | conjunctions | planned |
-| vocabulary | personal information | personal-information | planned |
-| vocabulary | family | family | planned |
-| vocabulary | home | home | planned |
-| vocabulary | daily routines | daily-routines | planned |
-| vocabulary | numbers/time/dates | numbers-time-dates | planned |
-| vocabulary | food/drinks | food-drinks | planned |
-| vocabulary | shopping | shopping | planned |
-| vocabulary | clothes | clothes | planned |
-| vocabulary | places | places | planned |
-| vocabulary | transport | transport | planned |
-| vocabulary | weather | weather | planned |
-| vocabulary | basic health | health | planned |
-| vocabulary | school/work | school-work | planned |
-| vocabulary | hobbies | hobbies | planned |
-| vocabulary | common verbs/adjectives | common-verbs-adjectives | planned |
-| vocabulary | basic requests and greetings | requests-and-greetings | planned |
-
-## A2
-
-| Competencia | Entrada | ID | Estado |
-|---|---|---|---|
-| grammar | regular and common irregular past | past-simple | editorial-batch-internal-review |
-| grammar | past continuous | past-continuous | planned |
-| grammar | past narrative contrast | past-narrative-contrast | planned |
-| grammar | will/going to/present continuous for arrangements | will-going-to-present-continuous-for-arrangements | planned |
-| grammar | present perfect introduction | present-perfect-simple | editorial-batch-internal-review |
-| grammar | ever/never, just/already/yet, for/since | ever-never-just-already-yet-for-since | planned |
-| grammar | infinitive of purpose | infinitive-of-purpose | planned |
-| grammar | gerund/infinitive introduction | gerund-infinitive | planned |
-| grammar | must/have to/should | must-have-to-should | planned |
-| grammar | could/may | could-may | planned |
-| grammar | first and zero conditional | first-and-zero-conditional | planned |
-| grammar | relative clauses basic | relative-clauses | planned |
-| grammar | passive introduction | passive | planned |
-| grammar | too/enough | too-enough | planned |
-| grammar | quantifiers | quantifiers | planned |
-| grammar | indefinite pronouns | indefinite-pronouns | planned |
-| grammar | reflexives | reflexives | planned |
-| grammar | adjective/adverb contrast | adjective-adverb-contrast | planned |
-| grammar | basic used to | used-to | planned |
-| grammar | question tags introduction | question-tags | planned |
-| grammar | prepositions expansion | prepositions | planned |
-| vocabulary | basic health | health | planned |
-| vocabulary | travel | travel | planned |
-| vocabulary | accommodation | accommodation | planned |
-| vocabulary | directions | directions | planned |
-| vocabulary | services | services | planned |
-| vocabulary | appointments | appointments | planned |
-| vocabulary | technology | technology | planned |
-| vocabulary | education | education | planned |
-| vocabulary | work | work | planned |
-| vocabulary | feelings | feelings | planned |
-| vocabulary | descriptions | descriptions | planned |
-| vocabulary | money | money | planned |
-| vocabulary | leisure | leisure | planned |
-| vocabulary | environment | environment | planned |
-| vocabulary | common phrasal verbs and collocations | common-phrasal-verbs-and-collocations | planned |
-| vocabulary | basic word formation and functional phrases | word-formation-and-functional-phrases | planned |
-
-## B1
-
-| Competencia | Entrada | ID | Estado |
-|---|---|---|---|
-| grammar | regular and common irregular past | past-simple | editorial-batch-internal-review |
-| grammar | present perfect introduction | present-perfect-simple | editorial-batch-internal-review |
-| grammar | question tags introduction | question-tags | planned |
-| grammar | PPC Foundations | present-perfect-continuous | preserved-pilot-internal-review |
-| grammar | perfect vs past and perfect simple vs continuous comparisons | perfect-vs-past-and-perfect-simple-vs-continuous-comparisons | planned |
-| grammar | past perfect | past-perfect-simple | planned |
-| grammar | narrative tenses | narrative-tenses | planned |
-| grammar | future forms | future-forms | planned |
-| grammar | future continuous introduction | future-continuous | planned |
-| grammar | zero/first/second conditionals | zero-first-second-conditionals | planned |
-| grammar | passive forms | passive-forms | planned |
-| grammar | reported statements/questions | reported-statements-questions | planned |
-| grammar | modal obligation/advice/deduction | modal-obligation-advice-deduction | planned |
-| grammar | gerunds/infinitives | gerunds-infinitives | planned |
-| grammar | used to/be used to/get used to | used-to-be-used-to-get-used-to | planned |
-| grammar | defining/nondefining relatives | defining-nondefining-relatives | planned |
-| grammar | indirect questions | indirect-questions | planned |
-| grammar | articles and determiners expansion | articles-and-determiners | planned |
-| grammar | comparative modifiers | comparative-modifiers | planned |
-| grammar | so/such | so-such | planned |
-| grammar | purpose/reason/contrast clauses | purpose-reason-contrast-clauses | planned |
-| grammar | dependent prepositions links | dependent-prepositions-links | planned |
-| grammar | causative introduction | causative | planned |
-| vocabulary | technology | technology | planned |
-| vocabulary | education | education | planned |
-| vocabulary | money | money | planned |
-| vocabulary | environment | environment | planned |
-| vocabulary | relationships | relationships | planned |
-| vocabulary | experiences | experiences | planned |
-| vocabulary | jobs | jobs | planned |
-| vocabulary | travel problems | travel-problems | planned |
-| vocabulary | health and injuries | health-and-injuries | planned |
-| vocabulary | media | media | planned |
-| vocabulary | opinions | opinions | planned |
-| vocabulary | culture | culture | planned |
-| vocabulary | common multi-meaning phrasal verbs | common-multi-meaning-phrasal-verbs | planned |
-| vocabulary | dependent prepositions | dependent-prepositions | planned |
-| vocabulary | collocations | collocations | planned |
-| vocabulary | word families | word-families | planned |
-| vocabulary | confusing words | confusing-words | planned |
-| vocabulary | functional conversation | functional-conversation | planned |
-| grammar | Present Perfect vs Past Simple | present-perfect-vs-past-simple | editorial-batch-internal-review |
-| vocabulary | Continue, finish and switch off | everyday-phrasal-verbs | editorial-batch-internal-review |
-
-## B2
-
-| Competencia | Entrada | ID | Estado |
-|---|---|---|---|
-| grammar | PPC Foundations | present-perfect-continuous | preserved-pilot-internal-review |
-| grammar | past perfect continuous | past-perfect-continuous | planned |
-| grammar | future perfect and continuous | future-perfect-and-continuous | planned |
-| grammar | tense/aspect contrasts | tense-aspect-contrasts | planned |
-| grammar | third and mixed conditionals | third-and-mixed-conditionals | planned |
-| grammar | wish/if only | wish-if-only | planned |
-| grammar | unreal past | unreal-past | planned |
-| grammar | modal perfects and deduction | modal-perfects-and-deduction | planned |
-| grammar | advanced passive and reporting passive | passive-and-reporting-passive | planned |
-| grammar | causative have/get | causative-have-get | planned |
-| grammar | reported speech nuance | reported-speech-nuance | planned |
-| grammar | advanced gerund/infinitive meaning changes | gerund-infinitive-meaning-changes | planned |
-| grammar | participle clauses | participle-clauses | planned |
-| grammar | reduced relatives | reduced-relatives | planned |
-| grammar | complex noun phrases | complex-noun-phrases | planned |
-| grammar | quantifiers/determiners | quantifiers-determiners | planned |
-| grammar | emphasis and clefts introduction | emphasis-and-clefts | planned |
-| grammar | inversion introduction | inversion | planned |
-| grammar | linking and concession | linking-and-concession | planned |
-| grammar | adjective order | adjective-order | planned |
-| grammar | adverb position | adverb-position | planned |
-| grammar | ellipsis/substitution introduction | ellipsis-substitution | planned |
-| vocabulary | environment | environment | planned |
-| vocabulary | collocations | collocations | planned |
-| vocabulary | society | society | planned |
-| vocabulary | science | science | planned |
-| vocabulary | business | business | planned |
-| vocabulary | health and sickness | health-and-sickness | planned |
-| vocabulary | news | news | planned |
-| vocabulary | law basics | law-basics | planned |
-| vocabulary | communication | communication | planned |
-| vocabulary | emotions | emotions | planned |
-| vocabulary | argumentation | argumentation | planned |
-| vocabulary | academic language | academic-language | planned |
-| vocabulary | idioms | idioms | planned |
-| vocabulary | phrasal verbs | phrasal-verbs | planned |
-| vocabulary | prefixes/suffixes | prefixes-suffixes | planned |
-| vocabulary | nuanced synonyms | nuanced-synonyms | planned |
-| vocabulary | register | register | planned |
-
-## C1
-
-| Competencia | Entrada | ID | Estado |
-|---|---|---|---|
-| grammar | complex noun phrases | complex-noun-phrases | planned |
-| grammar | ellipsis/substitution introduction | ellipsis-substitution | planned |
-| grammar | advanced tense/aspect | tense-aspect | planned |
-| grammar | advanced modality and hedging | modality-and-hedging | planned |
-| grammar | complex conditionals and inversion | complex-conditionals-and-inversion | planned |
-| grammar | subjunctive/mandative structures | subjunctive-mandative-structures | planned |
-| grammar | advanced passive/reporting | passive-reporting | planned |
-| grammar | nominalisation | nominalisation | planned |
-| grammar | participle and absolute clauses | participle-and-absolute-clauses | planned |
-| grammar | advanced relatives | relatives | planned |
-| grammar | clefts/pseudo-clefts | clefts-pseudo-clefts | planned |
-| grammar | fronting/inversion | fronting-inversion | planned |
-| grammar | emphasis | emphasis | planned |
-| grammar | advanced articles and reference | articles-and-reference | planned |
-| grammar | discourse markers | discourse-markers | planned |
-| grammar | cohesion | cohesion | planned |
-| grammar | register-sensitive grammar | register-sensitive-grammar | planned |
-| grammar | advanced comparison | comparison | planned |
-| grammar | agreement and ambiguity | agreement-and-ambiguity | planned |
-| vocabulary | abstract ideas | abstract-ideas | planned |
-| vocabulary | research | research | planned |
-| vocabulary | policy | policy | planned |
-| vocabulary | economics | economics | planned |
-| vocabulary | ethics | ethics | planned |
-| vocabulary | professional communication | professional-communication | planned |
-| vocabulary | persuasion | persuasion | planned |
-| vocabulary | hedging | hedging | planned |
-| vocabulary | discourse | discourse | planned |
-| vocabulary | advanced word formation | word-formation | planned |
-| vocabulary | polysemy | polysemy | planned |
-| vocabulary | idiomatic combinations | idiomatic-combinations | planned |
-| vocabulary | formal/informal alternatives | formal-informal-alternatives | planned |
-| vocabulary | connotation | connotation | planned |
-
-## C2
-
-| Competencia | Entrada | ID | Estado |
-|---|---|---|---|
-| grammar | refinement of aspect/modality and counterfactuality | refinement-of-aspect-modality-and-counterfactuality | planned |
-| grammar | syntactic ambiguity | syntactic-ambiguity | planned |
-| grammar | information structure | information-structure | planned |
-| grammar | sophisticated emphasis/fronting | sophisticated-emphasis-fronting | planned |
-| grammar | ellipsis and substitution in discourse | ellipsis-and-substitution-in-discourse | planned |
-| grammar | complex embedding | complex-embedding | planned |
-| grammar | stylistic variation | stylistic-variation | planned |
-| grammar | grammatical metaphor/nominalisation | grammatical-metaphor-nominalisation | planned |
-| grammar | parallelism | parallelism | planned |
-| grammar | cohesion and reference | cohesion-and-reference | planned |
-| grammar | register, pragmatic nuance and idiomatic syntax | register-pragmatic-nuance-and-idiomatic-syntax | planned |
-| grammar | editing for precision | editing-for-precision | planned |
-| grammar | advanced punctuation as syntax support | punctuation-as-syntax-support | planned |
-| vocabulary | fine semantic distinctions | fine-semantic-distinctions | planned |
-| vocabulary | figurative language | figurative-language | planned |
-| vocabulary | idiomatic and conventional expressions | idiomatic-and-conventional-expressions | planned |
-| vocabulary | rhetorical and stylistic choices | rhetorical-and-stylistic-choices | planned |
-| vocabulary | register shifts | register-shifts | planned |
-| vocabulary | domain-sensitive vocabulary | domain-sensitive-vocabulary | planned |
-| vocabulary | precision | precision | planned |
-| vocabulary | nuanced collocations | nuanced-collocations | planned |
-| vocabulary | rare meanings only where useful | rare-meanings-only-where-useful | planned |
-
-
+| Skill | Canonical ID | Levels (editorial) | State | Pages |
+|---|---|---|---|---|
+|grammar|subject-pronouns|A1|planned|—|
+|grammar|be-present|A1|internal-editorial-review|8|
+|grammar|possessive-adjectives-pronouns|A1|planned|—|
+|grammar|object-pronouns|A1|planned|—|
+|grammar|articles-a-an-the|A1|planned|—|
+|grammar|singular-plural|A1|planned|—|
+|grammar|demonstratives|A1|planned|—|
+|grammar|there-is-are|A1|planned|—|
+|grammar|have-have-got|A1|planned|—|
+|grammar|present-simple|A1|internal-editorial-review|8|
+|grammar|adverbs-of-frequency|A1|planned|—|
+|grammar|present-continuous|A1|internal-editorial-review|8|
+|grammar|imperatives|A1|planned|—|
+|grammar|can-can-t|A1|planned|—|
+|grammar|question-words|A1|planned|—|
+|grammar|word-order|A1|planned|—|
+|grammar|prepositions-of-place-time|A1|planned|—|
+|grammar|countable-uncountable|A1|planned|—|
+|grammar|some-any|A1|planned|—|
+|grammar|much-many-a-lot-of|A1|planned|—|
+|grammar|comparatives-superlatives|A1|planned|—|
+|grammar|past-be|A1|planned|—|
+|grammar|past-simple|A1, A2, B1|internal-editorial-review|14|
+|grammar|going-to|A1|planned|—|
+|grammar|conjunctions|A1|planned|—|
+|grammar|past-continuous|A2|planned|—|
+|grammar|past-narrative-contrast|A2|planned|—|
+|grammar|will-going-to-present-continuous-for-arrangements|A2|planned|—|
+|grammar|present-perfect-simple|A2, B1|internal-editorial-review|14|
+|grammar|ever-never-just-already-yet-for-since|A2|planned|—|
+|grammar|infinitive-of-purpose|A2|planned|—|
+|grammar|gerund-infinitive|A2|planned|—|
+|grammar|must-have-to-should|A2|planned|—|
+|grammar|could-may|A2|planned|—|
+|grammar|first-and-zero-conditional|A2|planned|—|
+|grammar|relative-clauses|A2|planned|—|
+|grammar|passive|A2|planned|—|
+|grammar|too-enough|A2|planned|—|
+|grammar|quantifiers|A2|planned|—|
+|grammar|indefinite-pronouns|A2|planned|—|
+|grammar|reflexives|A2|planned|—|
+|grammar|adjective-adverb-contrast|A2|planned|—|
+|grammar|used-to|A2|planned|—|
+|grammar|question-tags|A2, B1|planned|—|
+|grammar|prepositions|A2|planned|—|
+|grammar|present-perfect-continuous|B1, B2|preserved-pilot-internal-review|—|
+|grammar|perfect-vs-past-and-perfect-simple-vs-continuous-comparisons|B1|planned|—|
+|grammar|past-perfect-simple|B1|internal-editorial-review|8|
+|grammar|narrative-tenses|B1|planned|—|
+|grammar|future-forms|B1|planned|—|
+|grammar|future-continuous|B1|planned|—|
+|grammar|zero-first-second-conditionals|B1|planned|—|
+|grammar|passive-forms|B1|planned|—|
+|grammar|reported-statements-questions|B1|planned|—|
+|grammar|modal-obligation-advice-deduction|B1|planned|—|
+|grammar|gerunds-infinitives|B1|planned|—|
+|grammar|used-to-be-used-to-get-used-to|B1|planned|—|
+|grammar|defining-nondefining-relatives|B1|planned|—|
+|grammar|indirect-questions|B1|planned|—|
+|grammar|articles-and-determiners|B1|planned|—|
+|grammar|comparative-modifiers|B1|planned|—|
+|grammar|so-such|B1|planned|—|
+|grammar|purpose-reason-contrast-clauses|B1|planned|—|
+|grammar|dependent-prepositions-links|B1|planned|—|
+|grammar|causative|B1|planned|—|
+|grammar|past-perfect-continuous|B2|internal-editorial-review|8|
+|grammar|future-perfect-and-continuous|B2|planned|—|
+|grammar|tense-aspect-contrasts|B2|planned|—|
+|grammar|third-and-mixed-conditionals|B2|planned|—|
+|grammar|wish-if-only|B2|planned|—|
+|grammar|unreal-past|B2|planned|—|
+|grammar|modal-perfects-and-deduction|B2|planned|—|
+|grammar|passive-and-reporting-passive|B2|planned|—|
+|grammar|causative-have-get|B2|planned|—|
+|grammar|reported-speech-nuance|B2|planned|—|
+|grammar|gerund-infinitive-meaning-changes|B2|planned|—|
+|grammar|participle-clauses|B2|planned|—|
+|grammar|reduced-relatives|B2|planned|—|
+|grammar|complex-noun-phrases|B2, C1|planned|—|
+|grammar|quantifiers-determiners|B2|planned|—|
+|grammar|emphasis-and-clefts|B2|planned|—|
+|grammar|inversion|B2|planned|—|
+|grammar|linking-and-concession|B2|planned|—|
+|grammar|adjective-order|B2|planned|—|
+|grammar|adverb-position|B2|planned|—|
+|grammar|ellipsis-substitution|B2, C1|planned|—|
+|grammar|tense-aspect|C1|planned|—|
+|grammar|modality-and-hedging|C1|planned|—|
+|grammar|complex-conditionals-and-inversion|C1|planned|—|
+|grammar|subjunctive-mandative-structures|C1|planned|—|
+|grammar|passive-reporting|C1|planned|—|
+|grammar|nominalisation|C1|planned|—|
+|grammar|participle-and-absolute-clauses|C1|planned|—|
+|grammar|relatives|C1|planned|—|
+|grammar|clefts-pseudo-clefts|C1|planned|—|
+|grammar|fronting-inversion|C1|planned|—|
+|grammar|emphasis|C1|planned|—|
+|grammar|articles-and-reference|C1|planned|—|
+|grammar|discourse-markers|C1|planned|—|
+|grammar|cohesion|C1|planned|—|
+|grammar|register-sensitive-grammar|C1|planned|—|
+|grammar|comparison|C1|planned|—|
+|grammar|agreement-and-ambiguity|C1|planned|—|
+|grammar|refinement-of-aspect-modality-and-counterfactuality|C2|planned|—|
+|grammar|syntactic-ambiguity|C2|planned|—|
+|grammar|information-structure|C2|planned|—|
+|grammar|sophisticated-emphasis-fronting|C2|planned|—|
+|grammar|ellipsis-and-substitution-in-discourse|C2|planned|—|
+|grammar|complex-embedding|C2|planned|—|
+|grammar|stylistic-variation|C2|planned|—|
+|grammar|grammatical-metaphor-nominalisation|C2|planned|—|
+|grammar|parallelism|C2|planned|—|
+|grammar|cohesion-and-reference|C2|planned|—|
+|grammar|register-pragmatic-nuance-and-idiomatic-syntax|C2|planned|—|
+|grammar|editing-for-precision|C2|planned|—|
+|grammar|punctuation-as-syntax-support|C2|planned|—|
+|vocabulary|personal-information|A1|planned|—|
+|vocabulary|family|A1|planned|—|
+|vocabulary|home|A1|planned|—|
+|vocabulary|daily-routines|A1|internal-editorial-review|6|
+|vocabulary|numbers-time-dates|A1|planned|—|
+|vocabulary|food-drinks|A1|planned|—|
+|vocabulary|shopping|A1|planned|—|
+|vocabulary|clothes|A1|planned|—|
+|vocabulary|places|A1|planned|—|
+|vocabulary|transport|A1|planned|—|
+|vocabulary|weather|A1|planned|—|
+|vocabulary|health|A1, A2|planned|—|
+|vocabulary|school-work|A1|planned|—|
+|vocabulary|hobbies|A1|planned|—|
+|vocabulary|common-verbs-adjectives|A1|planned|—|
+|vocabulary|requests-and-greetings|A1|planned|—|
+|vocabulary|travel|A2|planned|—|
+|vocabulary|accommodation|A2|planned|—|
+|vocabulary|directions|A2|planned|—|
+|vocabulary|services|A2|planned|—|
+|vocabulary|appointments|A2|planned|—|
+|vocabulary|technology|A2, B1|planned|—|
+|vocabulary|education|A2, B1|planned|—|
+|vocabulary|work|A2|planned|—|
+|vocabulary|feelings|A2|planned|—|
+|vocabulary|descriptions|A2|planned|—|
+|vocabulary|money|A2, B1|planned|—|
+|vocabulary|leisure|A2|planned|—|
+|vocabulary|environment|A2, B1, B2|planned|—|
+|vocabulary|common-phrasal-verbs-and-collocations|A2|planned|—|
+|vocabulary|word-formation-and-functional-phrases|A2|planned|—|
+|vocabulary|relationships|B1|planned|—|
+|vocabulary|experiences|B1|planned|—|
+|vocabulary|jobs|B1|planned|—|
+|vocabulary|travel-problems|B1|planned|—|
+|vocabulary|health-and-injuries|B1|planned|—|
+|vocabulary|media|B1|planned|—|
+|vocabulary|opinions|B1|planned|—|
+|vocabulary|culture|B1|planned|—|
+|vocabulary|common-multi-meaning-phrasal-verbs|B1|planned|—|
+|vocabulary|dependent-prepositions|B1|planned|—|
+|vocabulary|collocations|B1, B2|planned|—|
+|vocabulary|word-families|B1|planned|—|
+|vocabulary|confusing-words|B1|planned|—|
+|vocabulary|functional-conversation|B1|planned|—|
+|vocabulary|society|B2|planned|—|
+|vocabulary|science|B2|planned|—|
+|vocabulary|business|B2|planned|—|
+|vocabulary|health-and-sickness|B2|planned|—|
+|vocabulary|news|B2|planned|—|
+|vocabulary|law-basics|B2|planned|—|
+|vocabulary|communication|B2|planned|—|
+|vocabulary|emotions|B2|planned|—|
+|vocabulary|argumentation|B2|planned|—|
+|vocabulary|academic-language|B2|planned|—|
+|vocabulary|idioms|B2|planned|—|
+|vocabulary|phrasal-verbs|B2|planned|—|
+|vocabulary|prefixes-suffixes|B2|planned|—|
+|vocabulary|nuanced-synonyms|B2|planned|—|
+|vocabulary|register|B2|planned|—|
+|vocabulary|abstract-ideas|C1|planned|—|
+|vocabulary|research|C1|planned|—|
+|vocabulary|policy|C1|planned|—|
+|vocabulary|economics|C1|planned|—|
+|vocabulary|ethics|C1|planned|—|
+|vocabulary|professional-communication|C1|planned|—|
+|vocabulary|persuasion|C1|planned|—|
+|vocabulary|hedging|C1|planned|—|
+|vocabulary|discourse|C1|planned|—|
+|vocabulary|word-formation|C1|planned|—|
+|vocabulary|polysemy|C1|planned|—|
+|vocabulary|idiomatic-combinations|C1|planned|—|
+|vocabulary|formal-informal-alternatives|C1|planned|—|
+|vocabulary|connotation|C1|planned|—|
+|vocabulary|fine-semantic-distinctions|C2|planned|—|
+|vocabulary|figurative-language|C2|planned|—|
+|vocabulary|idiomatic-and-conventional-expressions|C2|planned|—|
+|vocabulary|rhetorical-and-stylistic-choices|C2|planned|—|
+|vocabulary|register-shifts|C2|planned|—|
+|vocabulary|domain-sensitive-vocabulary|C2|planned|—|
+|vocabulary|precision|C2|planned|—|
+|vocabulary|nuanced-collocations|C2|planned|—|
+|vocabulary|rare-meanings-only-where-useful|C2|planned|—|
+|grammar|present-perfect-vs-past-simple|B1|internal-editorial-review|6|
+|vocabulary|everyday-phrasal-verbs|B1|internal-editorial-review|8|
+|grammar|stative-dynamic-verbs|B1, B2|internal-editorial-review|8|
+|grammar|negative-inversion|C1, C2|internal-editorial-review|8|
+|grammar|hedging|C1, C2|internal-editorial-review|8|
+|vocabulary|travel-essentials|A2|internal-editorial-review|6|
+|vocabulary|work-collocations|B1, B2|internal-editorial-review|6|
+|vocabulary|academic-evidence|C1|internal-editorial-review|6|
+|vocabulary|precision-and-register|C2|internal-editorial-review|6|

@@ -1,25 +1,25 @@
-# EnglishApp — lote 1 de academia
+# EnglishApp · estado vigente del lote 2
 
-Fecha: 2026-12-01. Requisitos vigentes: [PRODUCT_REQUIREMENTS.md](PRODUCT_REQUIREMENTS.md), leídos íntegramente (701 líneas, anexos A/B/C); precedencia 00 y 53–72. Rama de revisión: codex/academy-foundation-2026-12-01. Producción no se modifica.
+2026-12-01. Rama codex/academy-foundation-2026-12-01. Se conserva la aplicación existente; no hay publicación en producción. Requisitos: PRODUCT_REQUIREMENTS.md completo, precedencia 00 y 53–72.
 
-## Implementado en este lote
+## Implementado y probado
+- Perfil ampliado: objetivo, modalidad, motivo, nombre opcional, competencias, nivel declarado, minutos, días, hora y fecha opcionales. Edición y omisión sin perder progreso; no se promete alcanzar un nivel para una fecha.
+- Diagnóstico Grammar/Vocabulary opcional breve o detallado, ambas competencias o una sola: 24/48 tareas para ambas, 12/24 para una. Banco original de 48 familias/96 variantes. Respuestas, pausa, reanudación, retroceso, protección de intento incompleto y reintentos con variantes; feedback bilingüe después de finalizar.
+- Resultados separados por competencia, muestra y banda editorial; incertidumbre explícita. NO instrumento calibrado ni nivel general certificado. Véanse ASSESSMENT_RUBRICS.md y ASSESSMENT_SOURCES.json.
+- Plan de siete días elegidos desde hoy, basado en perfil, teoría publicada sin leer, prerrequisitos y repasos vencidos. Replanificación sin borrar progreso. Minutos estimados; los prerrequisitos inferiores son repaso opcional. No programa contenido no escrito ni exige Mastery superior.
+- Mistake Journal con tareas de recuperación funcionales, fechas 1/3/7/14/30 días, feedback e historial local. Algoritmo simple, no modelo de retención validado. Evidencia de lectura y comprobaciones separada, exportación local del estudio.
+- Ocho temas Grammar nuevos: Be, Present Simple, Present Continuous, Stative/Dynamic Meanings, Past Perfect Simple, Past Perfect Continuous, Negative Inversion, Hedging. Cinco Vocabulary: rutinas, viajes, colocaciones laborales, evidencia académica y precisión/registro. Con Foundations/Mastery internos, ejemplos y restricciones originales.
+- Total Academy: 17 temas / 136 páginas / 23 acepciones. PPC conserva por separado 100 páginas / 75 tareas / dos laboratorios. Los nuevos controles de comprensión son muestras breves, no evaluaciones completas de dominio.
+- Conceptos presionables reutilizan el diálogo PPC, con cierre y retorno de foco. Biblioteca con categoría y resultados progresivos de 40 en 40. Alias a1-be/a1-present/a1-continuous migrados a sus temas canónicos, sin borrar sus claves históricas.
+- Pruebas reproducibles de navegador, dependencias de desarrollo fijadas y lockfile; workflow de calidad preparado. Su ejecución en GitHub se informa por separado, no se presupone.
 
-- PPC: una entrada canónica present-perfect-continuous con Foundations/Mastery internas; conserva las 100 mini páginas, ejercicios, dos labs y claves v1/v2 del piloto. Las rutas antiguas redirigen con bloque/página.
-- Present Perfect Simple, Past Simple y comparación perfect/past tienen entradas independientes. El resumen agrupado B1 deja de ser tarjeta principal. Su ruta pasa a la comparación; su progreso histórico permanece sin atribuir dominio a los temas nuevos.
-- Primer lote nuevo: 4 temas, 42 mini páginas teóricas y tres acepciones léxicas con patrones y restricciones. Estado: revisión editorial interna, no aprobación externa. No se afirma haber completado A1 ni otro nivel.
-- Preferencias Light/Dark/System, idioma pedagógico EN+ES/EN/ES y tamaño de lectura; interfaz seleccionable independientemente. Cambio sin reiniciar contenido. Adaptación completa de los datos estructurados nuevos; textos mixtos históricos y etiquetas SVG literales requieren seguir normalizándose.
-- Biblioteca buscable EN/ES por competencia/nivel con enlaces a páginas exactas; apuntes por página, búsqueda/exportación JSON y expresiones guardadas por sense ID.
-- Bienvenida omisible y perfil local inicial: nombre opcional, objetivo, nivel declarado y minutos. No es cuenta autenticada ni nivel verificado. No bloquea biblioteca.
-- Cuatro versiones PPC no referenciadas retiradas tras commit de recuperación 9a72d4ff4e14a23d98890803d81d4a5f43b3afc7. Conservación de módulos activos y datos.
+## Pendiente; no se declara terminado
+- Completar profundidad y evaluaciones por tema de TODO Grammar/Vocabulary A1–C2. El mapa mínimo tiene 208 entradas; los temas planificados no son lecciones completas. Ningún nivel se considera terminado.
+- Revisar todos los grupos amplios históricos y normalizar sus textos/diagramas a los tres modos de idioma. Lo nuevo estructurado tiene traducción; algunas etiquetas históricas siguen mixtas.
+- Calibración empírica, fiabilidad, revisión docente independiente y ampliación/diversificación del banco diagnóstico; las variantes comparten constructos y no son muestras independientes de un nivel.
+- Más acepciones y IPA por entrada: dos nuevas entradas tienen IPA contrastado UK/US; no se inventó para el resto. Appointment ARRANGEMENT registra A2 como extensión opcional, no A1 verificado.
+- Investigación íntegra de todas las colecciones y aplicaciones enumeradas; no se han leído libros inaccesibles ni copiado sus bancos.
+- Safari/iPad físicos, lector de pantalla y zoom nativo de navegador. Solo Chromium aislado, dimensiones emuladas y reflujo CSS en esta sesión.
+- Cuentas autenticadas, sincronización, Studios, Cinema, Shadowing, audio/IA nuevo y evaluación integral permanecen en sus fases futuras. Los datos actuales son locales por origen.
 
-## Parcial o pendiente
-
-- Mapa mínimo: 117 entradas Grammar y 84 Vocabulary. No implica temario fuente completo ni validación de cada asignación. Los grupos restantes de modals/conditionals/passive/etc. están auditados para separación, no todos migrados.
-- Ampliación profunda del resto de Grammar/Vocabulary A1–C2; nivelación por acepción, IPA verificado y revisión docente externa.
-- Perfil académico completo (días, horarios, objetivo detallado), planificación diaria/semanal y diagnóstico Grammar/Vocabulary breve/detallado con calibración. No se muestra un examen falso ni puntuación CEFR.
-- Mistake Journal, repaso espaciado validado, gestión multiusuario autenticada y sincronización de cuenta. Progreso/notas siguen locales por origen.
-- Investigación exhaustiva de todos los libros y aplicaciones enumerados: registro distingue material consultado, localizado y pendiente. No hay PDFs English Path del propietario en el repositorio.
-- Safari/iPad físicos, zoom real de navegador y lector de pantalla: pendientes; dimensiones emuladas no equivalen a esos dispositivos.
-
-No se construyó audio/IA nuevo, Studios, Cinema, Shadowing ni otras fases multimedia. No se contrataron servicios. El propietario no ha aprobado este lote.
-
+El propietario aún no ha aprobado académica o visualmente este lote. Preview y evidencia: PREVIEW.md, QA_REPORT.md y qa/batch-2/.

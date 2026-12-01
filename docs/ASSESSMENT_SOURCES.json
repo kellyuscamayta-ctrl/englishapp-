@@ -1,0 +1,61 @@
+{
+  "checked": "2026-12-01",
+  "scope": "original diagnostic rules; editorial level sampling; no empirical calibration",
+  "families": 48,
+  "variants": 96,
+  "sourceByTopic": {
+    "be-present": "https://dictionary.cambridge.org/grammar/british-grammar/be",
+    "articles": "https://dictionary.cambridge.org/grammar/british-grammar/a-an-and-the",
+    "present-simple": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-simple",
+    "present-continuous": "https://dictionary.cambridge.org/grammar/british-grammar/present-continuous-i-am-",
+    "past-simple": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple",
+    "past-continuous": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/past-continuous-past-simple",
+    "present-perfect-simple": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect",
+    "present-perfect-continuous": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-simple-continuous",
+    "stative-dynamic-verbs": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/stative-verbs",
+    "past-perfect-simple": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-perfect",
+    "past-perfect-continuous": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-perfect",
+    "relative-clauses": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses",
+    "conditionals-third": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-third-mixed",
+    "reported-questions": "https://downloads.bbc.co.uk/worldservice/learningenglish/grammarchallenge/pdfs/gc_44_reported_questions.pdf",
+    "modal-deduction": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past",
+    "negative-inversion": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials",
+    "cleft-sentences": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/emphasis-cleft-sentences-inversion-auxiliaries",
+    "hedging": "https://dictionary.cambridge.org/grammar/british-grammar/hedges",
+    "everyday-phrasal-verbs": [
+      "https://dictionary.cambridge.org/grammar/british-grammar/phrasal-verbs",
+      "https://dictionary.cambridge.org/dictionary/english/carry-on",
+      "https://test-english.com/grammar-points/b1/b1-phrasal-verbs-3-exercises-and-explanation/"
+    ],
+    "daily-routines": [
+      "https://dictionary.cambridge.org/dictionary/english/breakfast",
+      "https://dictionary.cambridge.org/dictionary/english/home",
+      "https://dictionary.cambridge.org/dictionary/english/address",
+      "https://dictionary.cambridge.org/dictionary/english/appointment"
+    ],
+    "travel-essentials": [
+      "https://dictionary.cambridge.org/dictionary/english/miss",
+      "https://dictionary.cambridge.org/dictionary/english/borrow",
+      "https://dictionary.cambridge.org/dictionary/english/luggage",
+      "https://dictionary.cambridge.org/dictionary/english/return-ticket"
+    ],
+    "work-collocations": [
+      "https://dictionaryblog.cambridge.org/2018/10/17/making-an-effort-and-telling-a-joke-avoiding-common-errors-with-collocations/",
+      "https://dictionary.cambridge.org/dictionary/english/deadline",
+      "https://dictionary.cambridge.org/dictionary/english/concern",
+      "https://dictionary.cambridge.org/dictionary/english/responsibility"
+    ],
+    "academic-evidence": [
+      "https://dictionary.cambridge.org/dictionary/english/tentative",
+      "https://dictionary.cambridge.org/dictionary/english/corroborate",
+      "https://dictionary.cambridge.org/dictionary/english/underlying",
+      "https://dictionary.cambridge.org/dictionary/english/distinction"
+    ],
+    "precision-and-register": [
+      "https://dictionary.cambridge.org/dictionary/english/equivocal",
+      "https://dictionary.cambridge.org/dictionary/english/mitigate",
+      "https://dictionary.cambridge.org/dictionary/english/ostensible",
+      "https://dictionary.cambridge.org/dictionary/english/disinterested"
+    ]
+  }
+}

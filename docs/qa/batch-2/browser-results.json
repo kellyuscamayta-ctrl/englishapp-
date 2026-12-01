@@ -1,0 +1,1022 @@
+{
+  "checks": [
+    {
+      "name": "Expanded profile saved",
+      "ok": true
+    },
+    {
+      "name": "Goal persisted",
+      "ok": true
+    },
+    {
+      "name": "Profile name escaped",
+      "ok": true
+    },
+    {
+      "name": "Empty skills rejected",
+      "ok": true
+    },
+    {
+      "name": "Plan has seven sessions",
+      "ok": true
+    },
+    {
+      "name": "Preferred time displayed",
+      "ok": true
+    },
+    {
+      "name": "Plan links to real theory",
+      "ok": true
+    },
+    {
+      "name": "Replan functional",
+      "ok": true
+    },
+    {
+      "name": "Brief both skills has 24 items",
+      "ok": true
+    },
+    {
+      "name": "Unanswered cannot advance",
+      "ok": true
+    },
+    {
+      "name": "No feedback before finish",
+      "ok": true
+    },
+    {
+      "name": "Saved answer survives reload",
+      "ok": true
+    },
+    {
+      "name": "Results separate skills",
+      "ok": true
+    },
+    {
+      "name": "All 24 feedback entries visible",
+      "ok": true
+    },
+    {
+      "name": "History persisted",
+      "ok": true
+    },
+    {
+      "name": "Eight unknowns create eight review records",
+      "ok": true
+    },
+    {
+      "name": "Reload results does not duplicate history",
+      "ok": true
+    },
+    {
+      "name": "Retrieval gives feedback",
+      "ok": true
+    },
+    {
+      "name": "Review cannot be submitted twice",
+      "ok": true
+    },
+    {
+      "name": "Detailed one skill has 24 questions",
+      "ok": true
+    },
+    {
+      "name": "Unfinished attempt protected",
+      "ok": true
+    },
+    {
+      "name": "Attempt not silently overwritten",
+      "ok": true
+    },
+    {
+      "name": "Comprehension feedback available",
+      "ok": true
+    },
+    {
+      "name": "Reload does not duplicate assessment evidence",
+      "ok": true
+    },
+    {
+      "name": "Retake clears answers",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:foundations:meaning",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:foundations:context",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:foundations:regular",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:foundations:irregular",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:foundations:negative",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:foundations:questions",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:foundations:sounds",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:foundations:repair",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:mastery:habits",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:mastery:narrative",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:mastery:implicit",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:mastery:present-link",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:mastery:unreal",
+      "ok": true
+    },
+    {
+      "name": "Page past-simple:mastery:synthesis",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:foundations:meaning",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:foundations:form",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:foundations:negative-question",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:foundations:experience",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:foundations:result",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:foundations:states",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:foundations:adverbs",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:foundations:repair",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:mastery:quantity",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:mastery:open-period",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:mastery:dialect",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:mastery:gone-been",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:mastery:continuity",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-simple:mastery:framing",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-vs-past-simple:foundations:reference",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-vs-past-simple:foundations:same-event",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-vs-past-simple:foundations:since",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-vs-past-simple:mastery:context",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-vs-past-simple:mastery:story",
+      "ok": true
+    },
+    {
+      "name": "Page present-perfect-vs-past-simple:mastery:limits",
+      "ok": true
+    },
+    {
+      "name": "Page everyday-phrasal-verbs:foundations:meaning",
+      "ok": true
+    },
+    {
+      "name": "Page everyday-phrasal-verbs:foundations:story",
+      "ok": true
+    },
+    {
+      "name": "Page everyday-phrasal-verbs:foundations:entries",
+      "ok": true
+    },
+    {
+      "name": "Page everyday-phrasal-verbs:foundations:pronoun",
+      "ok": true
+    },
+    {
+      "name": "Page everyday-phrasal-verbs:mastery:meaning-shifts",
+      "ok": true
+    },
+    {
+      "name": "Page everyday-phrasal-verbs:mastery:contrast",
+      "ok": true
+    },
+    {
+      "name": "Page everyday-phrasal-verbs:mastery:repair",
+      "ok": true
+    },
+    {
+      "name": "Page everyday-phrasal-verbs:mastery:apply",
+      "ok": true
+    },
+    {
+      "name": "Page be-present:foundations:meaning",
+      "ok": true
+    },
+    {
+      "name": "Page be-present:foundations:agreement",
+      "ok": true
+    },
+    {
+      "name": "Page be-present:foundations:negative",
+      "ok": true
+    },
+    {
+      "name": "Page be-present:foundations:questions",
+      "ok": true
+    },
+    {
+      "name": "Page be-present:mastery:main-auxiliary",
+      "ok": true
+    },
+    {
+      "name": "Page be-present:mastery:contractions",
+      "ok": true
+    },
+    {
+      "name": "Page be-present:mastery:age-location",
+      "ok": true
+    },
+    {
+      "name": "Page be-present:mastery:explain",
+      "ok": true
+    },
+    {
+      "name": "Page present-simple:foundations:meaning",
+      "ok": true
+    },
+    {
+      "name": "Page present-simple:foundations:affirmative",
+      "ok": true
+    },
+    {
+      "name": "Page present-simple:foundations:negative",
+      "ok": true
+    },
+    {
+      "name": "Page present-simple:foundations:questions",
+      "ok": true
+    },
+    {
+      "name": "Page present-simple:mastery:frequency",
+      "ok": true
+    },
+    {
+      "name": "Page present-simple:mastery:contrast",
+      "ok": true
+    },
+    {
+      "name": "Page present-simple:mastery:time-clause",
+      "ok": true
+    },
+    {
+      "name": "Page present-simple:mastery:repair",
+      "ok": true
+    },
+    {
+      "name": "Page present-continuous:foundations:meaning",
+      "ok": true
+    },
+    {
+      "name": "Page present-continuous:foundations:form",
+      "ok": true
+    },
+    {
+      "name": "Page present-continuous:foundations:spelling",
+      "ok": true
+    },
+    {
+      "name": "Page present-continuous:foundations:arrangements",
+      "ok": true
+    },
+    {
+      "name": "Page present-continuous:mastery:temporary",
+      "ok": true
+    },
+    {
+      "name": "Page present-continuous:mastery:always",
+      "ok": true
+    },
+    {
+      "name": "Page present-continuous:mastery:state",
+      "ok": true
+    },
+    {
+      "name": "Page present-continuous:mastery:evidence",
+      "ok": true
+    },
+    {
+      "name": "Page stative-dynamic-verbs:foundations:meaning",
+      "ok": true
+    },
+    {
+      "name": "Page stative-dynamic-verbs:foundations:know",
+      "ok": true
+    },
+    {
+      "name": "Page stative-dynamic-verbs:foundations:have",
+      "ok": true
+    },
+    {
+      "name": "Page stative-dynamic-verbs:foundations:senses",
+      "ok": true
+    },
+    {
+      "name": "Page stative-dynamic-verbs:mastery:see",
+      "ok": true
+    },
+    {
+      "name": "Page stative-dynamic-verbs:mastery:be",
+      "ok": true
+    },
+    {
+      "name": "Page stative-dynamic-verbs:mastery:interpret",
+      "ok": true
+    },
+    {
+      "name": "Page stative-dynamic-verbs:mastery:apply",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-simple:foundations:reference",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-simple:foundations:form",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-simple:foundations:sequence",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-simple:foundations:state",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-simple:mastery:not-automatic",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-simple:mastery:quantity",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-simple:mastery:contraction",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-simple:mastery:narrative",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-continuous:foundations:meaning",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-continuous:foundations:form",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-continuous:foundations:duration",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-continuous:foundations:evidence",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-continuous:mastery:repetition",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-continuous:mastery:reference-contrast",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-continuous:mastery:state",
+      "ok": true
+    },
+    {
+      "name": "Page past-perfect-continuous:mastery:limits",
+      "ok": true
+    },
+    {
+      "name": "Page negative-inversion:foundations:purpose",
+      "ok": true
+    },
+    {
+      "name": "Page negative-inversion:foundations:auxiliary",
+      "ok": true
+    },
+    {
+      "name": "Page negative-inversion:foundations:only-adverbial",
+      "ok": true
+    },
+    {
+      "name": "Page negative-inversion:foundations:pairs",
+      "ok": true
+    },
+    {
+      "name": "Page negative-inversion:mastery:scope",
+      "ok": true
+    },
+    {
+      "name": "Page negative-inversion:mastery:negative-scope",
+      "ok": true
+    },
+    {
+      "name": "Page negative-inversion:mastery:register",
+      "ok": true
+    },
+    {
+      "name": "Page negative-inversion:mastery:repair",
+      "ok": true
+    },
+    {
+      "name": "Page hedging:foundations:purpose",
+      "ok": true
+    },
+    {
+      "name": "Page hedging:foundations:devices",
+      "ok": true
+    },
+    {
+      "name": "Page hedging:foundations:fact-inference",
+      "ok": true
+    },
+    {
+      "name": "Page hedging:foundations:politeness",
+      "ok": true
+    },
+    {
+      "name": "Page hedging:mastery:scope",
+      "ok": true
+    },
+    {
+      "name": "Page hedging:mastery:source",
+      "ok": true
+    },
+    {
+      "name": "Page hedging:mastery:overhedging",
+      "ok": true
+    },
+    {
+      "name": "Page hedging:mastery:apply",
+      "ok": true
+    },
+    {
+      "name": "Page daily-routines:foundations:context",
+      "ok": true
+    },
+    {
+      "name": "Page daily-routines:foundations:entries",
+      "ok": true
+    },
+    {
+      "name": "Page daily-routines:foundations:contrast",
+      "ok": true
+    },
+    {
+      "name": "Page daily-routines:mastery:transfer",
+      "ok": true
+    },
+    {
+      "name": "Page daily-routines:mastery:precision",
+      "ok": true
+    },
+    {
+      "name": "Page daily-routines:mastery:production",
+      "ok": true
+    },
+    {
+      "name": "Page travel-essentials:foundations:context",
+      "ok": true
+    },
+    {
+      "name": "Page travel-essentials:foundations:entries",
+      "ok": true
+    },
+    {
+      "name": "Page travel-essentials:foundations:contrast",
+      "ok": true
+    },
+    {
+      "name": "Page travel-essentials:mastery:transfer",
+      "ok": true
+    },
+    {
+      "name": "Page travel-essentials:mastery:precision",
+      "ok": true
+    },
+    {
+      "name": "Page travel-essentials:mastery:production",
+      "ok": true
+    },
+    {
+      "name": "Page work-collocations:foundations:context",
+      "ok": true
+    },
+    {
+      "name": "Page work-collocations:foundations:entries",
+      "ok": true
+    },
+    {
+      "name": "Page work-collocations:foundations:contrast",
+      "ok": true
+    },
+    {
+      "name": "Page work-collocations:mastery:transfer",
+      "ok": true
+    },
+    {
+      "name": "Page work-collocations:mastery:precision",
+      "ok": true
+    },
+    {
+      "name": "Page work-collocations:mastery:production",
+      "ok": true
+    },
+    {
+      "name": "Page academic-evidence:foundations:context",
+      "ok": true
+    },
+    {
+      "name": "Page academic-evidence:foundations:entries",
+      "ok": true
+    },
+    {
+      "name": "Page academic-evidence:foundations:contrast",
+      "ok": true
+    },
+    {
+      "name": "Page academic-evidence:mastery:transfer",
+      "ok": true
+    },
+    {
+      "name": "Page academic-evidence:mastery:precision",
+      "ok": true
+    },
+    {
+      "name": "Page academic-evidence:mastery:production",
+      "ok": true
+    },
+    {
+      "name": "Page precision-and-register:foundations:context",
+      "ok": true
+    },
+    {
+      "name": "Page precision-and-register:foundations:entries",
+      "ok": true
+    },
+    {
+      "name": "Page precision-and-register:foundations:contrast",
+      "ok": true
+    },
+    {
+      "name": "Page precision-and-register:mastery:transfer",
+      "ok": true
+    },
+    {
+      "name": "Page precision-and-register:mastery:precision",
+      "ok": true
+    },
+    {
+      "name": "Page precision-and-register:mastery:production",
+      "ok": true
+    },
+    {
+      "name": "Canonical redirect a1-be",
+      "ok": true
+    },
+    {
+      "name": "Canonical redirect a1-present",
+      "ok": true
+    },
+    {
+      "name": "Canonical redirect a1-continuous",
+      "ok": true
+    },
+    {
+      "name": "Shared concept dialog opens",
+      "ok": true
+    },
+    {
+      "name": "Concept returns focus",
+      "ok": true
+    },
+    {
+      "name": "Storage failure is reported",
+      "ok": true
+    },
+    {
+      "name": "Full search list accessible",
+      "ok": true
+    },
+    {
+      "name": "Search initially paginated",
+      "ok": true
+    },
+    {
+      "name": "More search results revealed",
+      "ok": true
+    },
+    {
+      "name": "Category filters results",
+      "ok": true
+    },
+    {
+      "name": "Profile axe light:bilingual",
+      "ok": true
+    },
+    {
+      "name": "Profile axe light:en",
+      "ok": true
+    },
+    {
+      "name": "Profile axe light:es",
+      "ok": true
+    },
+    {
+      "name": "Profile axe dark:bilingual",
+      "ok": true
+    },
+    {
+      "name": "Profile axe dark:en",
+      "ok": true
+    },
+    {
+      "name": "Profile axe dark:es",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:320:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:320:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:320:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:320:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:320:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:320:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:320:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:320:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:390:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:390:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:390:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:390:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:390:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:390:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:390:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:390:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:430:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:430:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:430:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:430:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:430:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:430:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:430:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:430:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:820:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:820:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:820:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:820:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:820:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:820:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:820:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:820:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:1024:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:1024:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:1024:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:1024:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:1024:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:1024:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:1024:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:1024:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:1280:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:1280:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:1280:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:1280:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:1280:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:1280:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:1280:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:1280:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:1440:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:1440:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:1440:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:1440:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:1440:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:1440:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:1440:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:1440:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:1920:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:1920:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:1920:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:1920:light",
+      "ok": true
+    },
+    {
+      "name": "No overflow study-plan:1920:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow diagnostic/run:1920:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow grammar/topic/past-perfect-simple/foundations/reference:1920:dark",
+      "ok": true
+    },
+    {
+      "name": "No overflow vocabulary/topic/precision-and-register/foundations/entries:1920:dark",
+      "ok": true
+    },
+    {
+      "name": "CSS reflow at 0.8",
+      "ok": true
+    },
+    {
+      "name": "CSS reflow at 1",
+      "ok": true
+    },
+    {
+      "name": "CSS reflow at 1.25",
+      "ok": true
+    },
+    {
+      "name": "CSS reflow at 2",
+      "ok": true
+    },
+    {
+      "name": "No JavaScript errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "a11y": [
+    {
+      "theme": "light",
+      "language": "bilingual",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "language": "en",
+      "violations": []
+    },
+    {
+      "theme": "light",
+      "language": "es",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "language": "bilingual",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "language": "en",
+      "violations": []
+    },
+    {
+      "theme": "dark",
+      "language": "es",
+      "violations": []
+    }
+  ],
+  "environment": "Chromium file-origin; CSS zoom is a reflow check, not native browser zoom or physical Safari"
+}
